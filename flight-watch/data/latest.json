@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:30:58+00:00",
+ "generated_at": "2026-11-29T20:33:34+00:00",
  "provider": "google",
  "origin": "TPE",
  "currency": "TWD",
@@ -105,7 +105,7 @@
     "fare_key": "2026-12-24/2026-12-27",
     "depart": "2026-12-24",
     "return": "2026-12-27",
-    "price": 14109,
+    "price": 14111,
     "airline": "台灣虎航",
     "stops": 0,
     "duration_min": 150,
@@ -113,7 +113,7 @@
     "url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQEaLhIKMjAyNi0xMi0yNCgAQBJIF2oFEgNUUEVyBRIDSUNOagUSA1RTQXIFEgNHTVAaLhIKMjAyNi0xMi0yNygAQA5IF2oFEgNJQ05yBRIDVFBFagUSA0dNUHIFEgNUU0E=&hl=zh-TW&curr=TWD",
     "options": [
      {
-      "price": 14109,
+      "price": 14111,
       "airline": "台灣虎航",
       "stops": 0,
       "duration_min": 150,
@@ -132,7 +132,7 @@
       "recommended": true
      },
      {
-      "price": 14856,
+      "price": 14858,
       "airline": "酷航",
       "stops": 0,
       "duration_min": 150,
@@ -151,7 +151,7 @@
       "recommended": false
      },
      {
-      "price": 18858,
+      "price": 18860,
       "airline": "大韓航空",
       "stops": 0,
       "duration_min": 150,
@@ -171,7 +171,7 @@
      }
     ],
     "recommended": {
-     "price": 14109,
+     "price": 14111,
      "airline": "台灣虎航",
      "stops": 0,
      "duration_min": 150,
@@ -204,7 +204,7 @@
      "fare_key": "2026-12-24/2026-12-27",
      "depart": "2026-12-24",
      "return": "2026-12-27",
-     "price": 14109,
+     "price": 14111,
      "airline": "台灣虎航",
      "stops": 0,
      "duration_min": 150,
@@ -212,7 +212,7 @@
      "url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQEaLhIKMjAyNi0xMi0yNCgAQBJIF2oFEgNUUEVyBRIDSUNOagUSA1RTQXIFEgNHTVAaLhIKMjAyNi0xMi0yNygAQA5IF2oFEgNJQ05yBRIDVFBFagUSA0dNUHIFEgNUU0E=&hl=zh-TW&curr=TWD",
      "options": [
       {
-       "price": 14109,
+       "price": 14111,
        "airline": "台灣虎航",
        "stops": 0,
        "duration_min": 150,
@@ -231,7 +231,7 @@
        "recommended": true
       },
       {
-       "price": 14856,
+       "price": 14858,
        "airline": "酷航",
        "stops": 0,
        "duration_min": 150,
@@ -250,7 +250,7 @@
        "recommended": false
       },
       {
-       "price": 18858,
+       "price": 18860,
        "airline": "大韓航空",
        "stops": 0,
        "duration_min": 150,
@@ -270,7 +270,7 @@
       }
      ],
      "recommended": {
-      "price": 14109,
+      "price": 14111,
       "airline": "台灣虎航",
       "stops": 0,
       "duration_min": 150,
