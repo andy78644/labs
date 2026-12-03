@@ -1,6 +1,18 @@
 {
- "updated_at": "2026-12-02T02:37:32+00:00",
+ "updated_at": "2026-12-03T07:27:23+00:00",
  "items": [
+  {
+   "id": "644e0a12185fb3d3",
+   "title": "AirAsia平機票優惠｜AirAsia全線機票75折飛曼谷沙巴 限時兩日快閃65折+$0手續費改期 - 香港經濟日報HKET",
+   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQT05KaUFCSFkxU280WS03UndxZnZodExpWnEtNVVhMzF0c2NWOGxDdTRhcktWZThuVF9nR2ozZE93UjV5WXFxMVNtOFVJclZPM1h1ZnZSdVcwWVVoWmJrVEE2Y0RHM0ZiTnpNM0xPZ0xZZE9PUGpSdWZoTmJHTDdQR2kxMjI3a25CZVlHWWxWWEpIVUt1QmJPV3hRNDlJZDRxcEtQN2w5d1UxNVJ5QnBJSEM0VTZSM243NDFFb0tVYmNLRkZ1TTZFVXhmRWMwUS1hX1E5R0ltdU1NVU1oSnMtMEVMV0hRV0xlQTFmdUtkVjBHakxTNk1Mb1JqNGlXUUNQWWtkQm45bEtJekV2c3cyNUhjWjZBQUVOWGRsNVBQcktudWlBbEltZUtZM1BUa3RnNVY5cTF5LXYtRDJJSjZ1MmJqS0hmVE1pd09zM0tJM2pyOXNBQkhBdkNNV09OODlmR1EzMFFNVjFGOGp3VjJIN09RMmNmNnhZRi1uZVZEelBjN29IWHFuQ0twUnF3dnNVX1EzcW95ejVlY01kcU03T19GTmtLVUZlSG5QS1FQTkk4eU1kdWQ5Tm5idnNaNnNzazRWZnhpLTVyanJ5TnpZOGt4Ulg4bDQ?oc=5",
+   "source": "香港經濟日報HKET",
+   "published": "2026-12-02T11:35:30+00:00",
+   "routes": [
+    "BKK/DMK"
+   ],
+   "first_seen": "2026-12-03T07:27:23+00:00",
+   "notified": true
+  },
   {
    "id": "a2c2905952db5af9",
    "title": "東京、雪梨機票買一送一！雄獅旅遊×星宇航空今天開搶，熊本、香港來回2,888元起 | ELLE - Yahoo新聞",
@@ -72,6 +84,18 @@
     "NRT/HND"
    ],
    "first_seen": "2026-12-01T02:10:18+00:00",
+   "notified": true
+  },
+  {
+   "id": "f5cc357992f73b19",
+   "title": "雄獅12月1日開搶！星宇航空雪梨、東京機票買一送一 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ORFpuSXZNbUw5QzByZF9sdmQyUEpHeXpOVkNYMG1QWTRzWjd3Y19QVVE5MWZ6WmNxODZIZXJSMDRnZV9xTS13Y1JUeWpJZ0h60gFWQVVfeXFMTW5MOXdQdjNVQXdUcEMwQXBVbkNxSURZX2x3cnp1MkZTZGdBZkRQelZUM1U5MXFNNUpHSW1rX1BZT1pwVDNyaVFMWVBMYnFRTncxU2I4SXc?oc=5",
+   "source": "UDN",
+   "published": "2026-11-30T06:34:28+00:00",
+   "routes": [
+    "NRT/HND"
+   ],
+   "first_seen": "2026-12-03T07:27:23+00:00",
    "notified": true
   },
   {
@@ -433,69 +457,6 @@
     "NRT/HND"
    ],
    "first_seen": "2026-11-07T21:53:00+00:00",
-   "notified": true
-  },
-  {
-   "id": "054f1e8c99b0d6d6",
-   "title": "大灣區航空GBA限時機票優惠！85折飛東京/大阪/台北等12熱門航點 即睇優惠詳情 - U Travel",
-   "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNdEFiUVQxUW5RYUJsUFdhU3BsbUZVU25hNnZuTUoxVlV2bGlkMkItZTF2RmUtVEVsQnVmNzhSQW1RRldzTk93blZfMlJwT1JWUnNhZi10TmhpZW9mNExITHRQSXIzbjduTWdGQVJ0dUhMcThCSkx6N0xDT0pkSVdPTVo4a2tWSHZsbVhPVl9mQ01tQkdWR2JEbTJwTGl2eWNWaGRpV29IUjlfRzZyaFBqTFZJYlZVb19UUmxOVU5QSDNmOUk3WlQ0Z3NnbHAzZ3dvMHRJY0ZURndvdUFaNklhXzJ6aTVKem13aGVydFJJSUExSjFzQnotbl81dHZld0RmX3pUN3JfVFRxeVlDaWdfS01DSXlQdXFZd2VHaVpYTFhqR0VHcGhGSFN6eUkxSVhnUGpjSDJhMW45NFk2X2liekhJZzF2YlFNcXBVWkcyUGU2Y0JjbWVaVjlaekNueU5BVXljZHJRZjdqd0pvLXo3aUloeEJKQUpqZnV2RU1DdWNjeHR1Q1ptYlBUbjlqRzZjeXdfMERSWk5YcUJBT0F6MjJfYUNES0l5emt4ZXE1T3NXc0NkeUdRZEx4ZnNpZ1puMkplMDQ0R2plUQ?oc=5",
-   "source": "U Travel",
-   "published": "2026-11-05T05:59:54+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-05T06:50:02+00:00",
-   "notified": true
-  },
-  {
-   "id": "43e7804425a4dcfb",
-   "title": "中華航空突發日韓機票優惠！$1490起飛東京/福岡/首爾等8大航點 包23KG行李 - U Travel",
-   "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNMzVUWjE5a01BeDNEdVZTXzdzZngyRzBjQkVpd2ljWjg4c2VXUzlXMElJZXZObW96dHoxQzBQbzVtUHVHcEFxLV95NjFVQ0F6am1SOUducWFaeHdzUkpVcDhSb200NUF3M296X2hNNm5qcnoxeThUZzVfTnFtQmR6VjFDb2dBVmw4SUpkY05aUUxGQ0F4THpscWl0V1l4Z3hXNENDTU84R0VISjBYRnRLN1JpQzJkMTc1dU5qUnl1Y240OU1LUl9iOTV1WkY0T2FuaUI5VEpQem14SlI0cmE3QTJtZWY0dmotVTdMVEdDT1RMeXhrZnAyVHo1Q2dveEVKNm01LVRYOWNVWDAxckpZUElhNUlaN01rVjktaDl3bjdKcWdZejdQZFlzQzBKTFlETmtKbHhLMFZGUmJ2dXc2LXBYcHQ4bnR6dTIxOG5aT2Y4VEwwd2ZKRVJVVGFmdFJuN3hoYnU5Vzhzci0wY3JnUkQtdnlnRWhtdVJMVVVkTGpBbUpwZ2U5UmVuUFVFd3VFTUpNUkItX3FmR1pyUURxb3I0N1k2QQ?oc=5",
-   "source": "U Travel",
-   "published": "2026-11-05T04:32:57+00:00",
-   "routes": [
-    "NRT/HND",
-    "ICN/GMP"
-   ],
-   "first_seen": "2026-11-05T06:50:02+00:00",
-   "notified": true
-  },
-  {
-   "id": "e4f1faa21e6c93c1",
-   "title": "大灣區航空優惠｜台北機票$80起！東京/大阪/福岡85折 包20KG行李 - 香港01",
-   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQMS0tMUZEcnEtZWYxV0xPNldPaktsRTVsU1I3NzFJY3FTUmtmNXFmVVNRZTlwN0NZWWFubkdRbkMtNS1KZzk3bmFFVTMtN29NTF9WcUF3anB0LW1GS2JzT3prUE56eUZ0VFlRLUM5WjFDZER3QWpfdkx2aE9BWXdIQ0s1c0xLdmJUNkR3VlQxSHdONW9vUm01RTJmZVlKUVFUTmlBTGw5cV82T3IzRXRJNnlyNWdnTWNDVi01d0lGTmxKYmtTYzJNaDFaQzZjeXFHdmM4dWNDbU00WmZXSzhmRHZmSFdWTGdYbHY2Y1pyV1dYT2VUN1UxV1BDRVpOdlpVSm9xR1JXbnZ0RThIc3ZPUFU0ejI2ZzEtRVpUUUM0Y0JtblU4cW05eGtnWUJjbTNveGtHdFJSNVNBbmNzTy1QaS1CTHB6Q3MxSFp5UzM2QzROMTdueVhkcWdBT3FyUEFOdzVBdE1nYkp0TDUwYjVSem84WmZIMzZ4?oc=5",
-   "source": "香港01",
-   "published": "2026-11-05T03:24:28+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-05T06:50:02+00:00",
-   "notified": true
-  },
-  {
-   "id": "89ce4c5b5b3c2984",
-   "title": "機票優惠｜香港航空20周年限時優惠 機票高達8折 上海、東京、曼谷全線20多個精選航點任揀（附詳情） - 香港經濟日報HKET",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGpHeUJWX3dfYU45RHVFUTJHWVRXQ1czWmgweF9sLVJybFdPdGhaWEh5ZzRIcGtMaHNWMUV3aDFpOTlDY3IxX19rZlV6ZG1jb2tWU09NSGpXaWJfTmpDSVk3Z1B5aW0tbmYxUktDUUpDQVpreTZ1X19xTXkzZWNHQVBLRDN4ckc5QkpwWV94VlNtMHM?oc=5",
-   "source": "香港經濟日報HKET",
-   "published": "2026-11-04T08:51:00+00:00",
-   "routes": [
-    "NRT/HND",
-    "BKK/DMK"
-   ],
-   "first_seen": "2026-11-07T06:00:27+00:00",
-   "notified": true
-  },
-  {
-   "id": "59297b07144e2e18",
-   "title": "香港航空20週年機票優惠！8折起飛台北/東京/首爾多個熱門航點 包23kg寄艙行李 - U Travel",
-   "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPV2FxN2NLY3RvZnp2Z0cybHVjTy1JVTlucG1KbmNjYS0xOXV0WFZyWlhQTDhqMjlOVlp5MGM1eVNVdDkyWUw3ZEJ0YmVrWVhXTUJCT2JLMW9CN1NsRG44aVlQa3Y5S05IenFjSzdxbWk3bVpVNl9sV1BJS0txR282cG5HSDNWbDBCTW5uRkl6MUJfVU1YdmtRdDU0SGFNOHplSl96VWttUzNGRVd0M2RrS3Q3RnhZVmZyWVk1ZWIyVWVlWGhfV2JtcjRJNkdNTG56b2RtMnNiSjFTZ3JnVmxHQUl5ZjBwSEc3NzgzZ1dtZzhoM255RkJIR2ctNENTR3pJMF9lWmpxdWdJbEVPTG1xNHVVNVBjeWVha3dpR0JFNUtMY0NvSDdhM3d0TDJtdWxmQzAtRzVPZEt0Z3ZZNHpPM2ZCaTY4c21TeE43QVZmaTNrVldTQ3FVWVkzOW52VHhiX0lHT2dHbEtDejdVQjI2aVk0bkhUaUZ3cGN6dFJKTjNWX3JNM3F5ZXBrbDZVSk40YS1IRXYyRy1vUTktclpFMGwxMGhhWTVwWTdDOHBGQVF0a1hzZEpPZExqN1oyN0ZGNGdOLTZtdXJmZw?oc=5",
-   "source": "U Travel",
-   "published": "2026-11-04T04:39:14+00:00",
-   "routes": [
-    "NRT/HND",
-    "ICN/GMP"
-   ],
-   "first_seen": "2026-11-04T06:26:21+00:00",
    "notified": true
   }
  ]
