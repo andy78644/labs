@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T07:27:23+00:00",
+ "updated_at": "2026-12-04T20:53:22+00:00",
  "items": [
   {
    "id": "644e0a12185fb3d3",
@@ -144,6 +144,18 @@
     "NRT/HND"
    ],
    "first_seen": "2026-11-30T08:27:16+00:00",
+   "notified": true
+  },
+  {
+   "id": "b20f45491a3891b7",
+   "title": "雄獅12/1開搶！星宇航空雪梨、東京機票買一送一 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhbkVQcnBCOGZLeVVHS3VFUlhHeTRkUUwxWUsxWVlINkw5Qk05MDljaHgxYVJBTGlxbEY1LU8wU05ONEczY3RzX9IBTEFVX3lxTE1sM2RmbThlWmstbUJLYzdldTZXTTN4bUpCWlV1bkpQMG4yd1p3VUdmaGhkTVNOUHI0akhveEE0cnBGNHM3LW5BNHo1cTk?oc=5",
+   "source": "三立新聞",
+   "published": "2026-11-30T03:37:00+00:00",
+   "routes": [
+    "NRT/HND"
+   ],
+   "first_seen": "2026-12-04T20:53:22+00:00",
    "notified": true
   },
   {
@@ -433,30 +445,6 @@
     "ICN/GMP"
    ],
    "first_seen": "2026-11-09T06:35:30+00:00",
-   "notified": true
-  },
-  {
-   "id": "ae7220aef3ee0db6",
-   "title": "旅遊雙11優惠｜來回東京機票低至$11！Mastercard減$7527 - UHK 港生活",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRHp1ZnZaNGt1aUVBRjZqVjlBZmpZS2FxQkMwWHhDOEMtZlVuVUtRZDVacG1RQml2SjdkOS16bVZjYUU1c2lNMGhYZ0lXZU02Y0g0cnFtWXk5Z0h2ek5OYWJaRTBUMDlxanA0NTNib2M2a3NNaWFWUFFuaGxZUjVzTUZhMW5HY05NZjN1TlRneTc3b1R3ZzAwN1BvWHY4VmNadXBzRVU4UHRPbDlQeURsR0k0Si1VU2YtOUthMjBpeU95QkEyZWh2MXpVVXFCbFRqLUt5cDU2eEswT0l6VHZ3UnYxOG5hYkJmQlJWdWUtNDJwM1RQUHJTV0N6SDlodWFvOWN2b05HaEJ3X2FZOG9JYVJ2MW53clFHV3ZLQVlR?oc=5",
-   "source": "UHK 港生活",
-   "published": "2026-11-06T04:14:09+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-06T06:50:50+00:00",
-   "notified": true
-  },
-  {
-   "id": "6543f8ec2c0fb41e",
-   "title": "Trip.com雙11優惠｜來回東京機票低至$11！Mastercard減$7527 - UHK 港生活",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRHp1ZnZaNGt1aUVBRjZqVjlBZmpZS2FxQkMwWHhDOEMtZlVuVUtRZDVacG1RQml2SjdkOS16bVZjYUU1c2lNMGhYZ0lXZU02Y0g0cnFtWXk5Z0h2ek5OYWJaRTBUMDlxanA0NTNib2M2a3NNaWFWUFFuaGxZUjVzTUZhMW5HY05NZjN1TlRneTc3b1R3ZzAwN1BvWHY4VmNadXBzRVU4UHRPbDlQeURsR0k0Si1VU2YtOUthMjBpeU95QkEyZWh2MXpVVXFCbFRqLUt5cDU2eEswT0l6VHZ3UnYxOG5hYkJmQlJWdWUtNDJwM1RQUHJTV0N6SDlodWFvOWN2b05HaEJ3X2FZOG9JYVJ2MW53clFHV3ZLQVlR?oc=5",
-   "source": "UHK 港生活",
-   "published": "2026-11-06T04:14:09+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-07T21:53:00+00:00",
    "notified": true
   }
  ]
