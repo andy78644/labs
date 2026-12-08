@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-08T02:03:18+00:00",
+ "updated_at": "2026-12-08T18:31:40+00:00",
  "items": [
+  {
+   "id": "fa35592db1c000ef",
+   "title": "飛首爾2,599元起！酷航「12/12全航線促銷」開搶，直飛東京、北海道搭波音787省荷包|旅遊 - WalkerLand 窩客島",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2S0VtTnR3cHhxN3BDRXdlQ0dvYkNfTWxnODczcmpkS1pNN0VDNTI4S1d3M2U2Ty1fRWRNenJKR184d2ZiS2pfR29HWU9EZzhlMWxXa3hRbHNzci01bUE?oc=5",
+   "source": "WalkerLand 窩客島",
+   "published": "2026-12-08T18:15:00+00:00",
+   "routes": [
+    "NRT/HND",
+    "ICN/GMP"
+   ],
+   "first_seen": "2026-12-08T18:31:40+00:00",
+   "notified": true
+  },
+  {
+   "id": "a34567e036803865",
+   "title": "酷航推優惠航班 首爾票價2599元起新加坡轉機加購600 元飛東南亞 - 匯流新聞網",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQS0RFWjdjRUROU2NGQXVNRlNQT2pxeHlvVklUWFFabUJHWkVkRWUtd0s4VVpJSVlDQ2NGaHlZb2pWY3dtWG1NMHVUOE1XbWhlZUNORkt1enN5cDZRajJGR3ZPWXRUa0otNnlXZ28zdFBCUVdFb0wtWEllamhIbzB5UVdheVZORVQ1aU41MzdzVG51b04yX2FRWmZLN0wwMVNoLVRlOU5FZ1J0dHVhX285WUpIeGtVRFdWRXlnenMtZjFRNFUzZzE1RmY1ZC1VUHoza29fcEZWZlZkTnY4SjZ1emhqTmQ0Ykc3NTV2SGEyOWVzRGp3d3E2MDYxb1ZFWEd2d0Z4U0xqLWdxS2FKa0p2cE1iXzkzOS1jVmFSdDV2WjloNVRfaU1IcjZYQUZBZ0w1M19wUVdDNmFZZHUtODh3?oc=5",
+   "source": "匯流新聞網",
+   "published": "2026-12-08T10:25:59+00:00",
+   "routes": [
+    "ICN/GMP"
+   ],
+   "first_seen": "2026-12-08T18:31:40+00:00",
+   "notified": true
+  },
   {
    "id": "60eb8baa2bfd21cf",
    "title": "香港航空「週二激賞飛」凌晨開搶！台北來回$384起/首爾$651起 包23kg寄艙行李 - U Travel",
