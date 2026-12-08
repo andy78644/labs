@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:17:42+00:00",
+ "generated_at": "2026-12-08T02:03:18+00:00",
  "provider": "google",
  "origin": "TPE",
  "currency": "TWD",
@@ -17,7 +17,7 @@
     "fare_key": "2026-12-25/2026-12-27",
     "depart": "2026-12-25",
     "return": "2026-12-27",
-    "price": 45938,
+    "price": 45986,
     "airline": "樂桃航空",
     "stops": 0,
     "duration_min": 185,
@@ -25,7 +25,7 @@
     "url": "https://www.google.com/travel/flights/search?tfs=QgIBAUgBmAEBGi4SCjIwMjYtMTItMjUoAEAASAhqBRIDVFBFcgUSA05SVGoFEgNUU0FyBRIDSE5EGi4SCjIwMjYtMTItMjcoAEAOSBdqBRIDTlJUcgUSA1RQRWoFEgNITkRyBRIDVFNB&hl=zh-TW&curr=TWD",
     "options": [
      {
-      "price": 45938,
+      "price": 45986,
       "airline": "樂桃航空",
       "stops": 0,
       "duration_min": 185,
@@ -44,7 +44,7 @@
       "recommended": false
      },
      {
-      "price": 46858,
+      "price": 46906,
       "airline": "酷航",
       "stops": 0,
       "duration_min": 185,
@@ -63,7 +63,7 @@
       "recommended": true
      },
      {
-      "price": 47276,
+      "price": 47324,
       "airline": "台灣虎航",
       "stops": 0,
       "duration_min": 180,
@@ -78,11 +78,11 @@
       "flight_numbers": [
        "IT200"
       ],
-      "google_best": false,
+      "google_best": true,
       "recommended": false
      },
      {
-      "price": 58218,
+      "price": 61682,
       "airline": "長榮航空",
       "stops": 0,
       "duration_min": 185,
@@ -97,11 +97,11 @@
       "flight_numbers": [
        "BR198"
       ],
-      "google_best": true,
+      "google_best": false,
       "recommended": false
      },
      {
-      "price": 61420,
+      "price": 64204,
       "airline": "長榮航空",
       "stops": 0,
       "duration_min": 185,
@@ -120,7 +120,7 @@
       "recommended": false
      },
      {
-      "price": 100544,
+      "price": 100604,
       "airline": "星宇航空",
       "stops": 0,
       "duration_min": 190,
@@ -140,7 +140,7 @@
      }
     ],
     "recommended": {
-     "price": 46858,
+     "price": 46906,
      "airline": "酷航",
      "stops": 0,
      "duration_min": 185,
@@ -158,12 +158,12 @@
      "google_best": true,
      "recommended": true
     },
-    "median": 45009,
-    "samples": 38,
-    "change_pct": 2.1
+    "median": 45002,
+    "samples": 37,
+    "change_pct": 2.2
    },
-   "median_best": 45009,
-   "prev_best": 46000,
+   "median_best": 45002,
+   "prev_best": 45938,
    "fare_keys": [
     "2026-12-25/2026-12-27"
    ],
@@ -173,7 +173,7 @@
      "fare_key": "2026-12-25/2026-12-27",
      "depart": "2026-12-25",
      "return": "2026-12-27",
-     "price": 45938,
+     "price": 45986,
      "airline": "樂桃航空",
      "stops": 0,
      "duration_min": 185,
@@ -181,7 +181,7 @@
      "url": "https://www.google.com/travel/flights/search?tfs=QgIBAUgBmAEBGi4SCjIwMjYtMTItMjUoAEAASAhqBRIDVFBFcgUSA05SVGoFEgNUU0FyBRIDSE5EGi4SCjIwMjYtMTItMjcoAEAOSBdqBRIDTlJUcgUSA1RQRWoFEgNITkRyBRIDVFNB&hl=zh-TW&curr=TWD",
      "options": [
       {
-       "price": 45938,
+       "price": 45986,
        "airline": "樂桃航空",
        "stops": 0,
        "duration_min": 185,
@@ -200,7 +200,7 @@
        "recommended": false
       },
       {
-       "price": 46858,
+       "price": 46906,
        "airline": "酷航",
        "stops": 0,
        "duration_min": 185,
@@ -219,7 +219,7 @@
        "recommended": true
       },
       {
-       "price": 47276,
+       "price": 47324,
        "airline": "台灣虎航",
        "stops": 0,
        "duration_min": 180,
@@ -234,11 +234,11 @@
        "flight_numbers": [
         "IT200"
        ],
-       "google_best": false,
+       "google_best": true,
        "recommended": false
       },
       {
-       "price": 58218,
+       "price": 61682,
        "airline": "長榮航空",
        "stops": 0,
        "duration_min": 185,
@@ -253,11 +253,11 @@
        "flight_numbers": [
         "BR198"
        ],
-       "google_best": true,
+       "google_best": false,
        "recommended": false
       },
       {
-       "price": 61420,
+       "price": 64204,
        "airline": "長榮航空",
        "stops": 0,
        "duration_min": 185,
@@ -276,7 +276,7 @@
        "recommended": false
       },
       {
-       "price": 100544,
+       "price": 100604,
        "airline": "星宇航空",
        "stops": 0,
        "duration_min": 190,
@@ -296,7 +296,7 @@
       }
      ],
      "recommended": {
-      "price": 46858,
+      "price": 46906,
       "airline": "酷航",
       "stops": 0,
       "duration_min": 185,
@@ -314,9 +314,9 @@
       "google_best": true,
       "recommended": true
      },
-     "median": 45009,
-     "samples": 38,
-     "change_pct": 2.1
+     "median": 45002,
+     "samples": 37,
+     "change_pct": 2.2
     }
    ]
   },
@@ -329,18 +329,160 @@
    "group": "聖誕節",
    "city": "首爾",
    "alert_below": null,
-   "best": null,
-   "median_best": null,
-   "prev_best": null,
+   "best": {
+    "fare_key": "2026-12-25/2026-12-27",
+    "depart": "2026-12-25",
+    "return": "2026-12-27",
+    "price": 40122,
+    "airline": "長榮航空",
+    "stops": 0,
+    "duration_min": 145,
+    "depart_time": "07:05",
+    "url": "https://www.google.com/travel/flights/search?tfs=QgIBAUgBmAEBGi4SCjIwMjYtMTItMjUoAEAASAhqBRIDVFBFcgUSA0lDTmoFEgNUU0FyBRIDR01QGi4SCjIwMjYtMTItMjcoAEAOSBdqBRIDSUNOcgUSA1RQRWoFEgNHTVByBRIDVFNB&hl=zh-TW&curr=TWD",
+    "options": [
+     {
+      "price": 40122,
+      "airline": "長榮航空",
+      "stops": 0,
+      "duration_min": 145,
+      "depart_time": "07:05",
+      "arrive_time": "10:30",
+      "from_airport": "TPE",
+      "to_airport": "ICN",
+      "via": [],
+      "airline_codes": [
+       "BR"
+      ],
+      "flight_numbers": [
+       "BR170"
+      ],
+      "google_best": false,
+      "recommended": true
+     },
+     {
+      "price": 45544,
+      "airline": "中華航空",
+      "stops": 0,
+      "duration_min": 150,
+      "depart_time": "07:50",
+      "arrive_time": "11:20",
+      "from_airport": "TPE",
+      "to_airport": "ICN",
+      "via": [],
+      "airline_codes": [
+       "CI"
+      ],
+      "flight_numbers": [
+       "CI160"
+      ],
+      "google_best": false,
+      "recommended": false
+     }
+    ],
+    "recommended": {
+     "price": 40122,
+     "airline": "長榮航空",
+     "stops": 0,
+     "duration_min": 145,
+     "depart_time": "07:05",
+     "arrive_time": "10:30",
+     "from_airport": "TPE",
+     "to_airport": "ICN",
+     "via": [],
+     "airline_codes": [
+      "BR"
+     ],
+     "flight_numbers": [
+      "BR170"
+     ],
+     "google_best": false,
+     "recommended": true
+    },
+    "median": 50796,
+    "samples": 38,
+    "change_pct": -21.0
+   },
+   "median_best": 50796,
+   "prev_best": 34288,
    "fare_keys": [
     "2026-12-25/2026-12-27"
    ],
-   "last_seen": {
-    "price": 34288,
-    "fare_key": "2026-12-25/2026-12-27",
-    "t": "2026-12-06T20:34:19+00:00"
-   },
-   "fares": []
+   "last_seen": null,
+   "fares": [
+    {
+     "fare_key": "2026-12-25/2026-12-27",
+     "depart": "2026-12-25",
+     "return": "2026-12-27",
+     "price": 40122,
+     "airline": "長榮航空",
+     "stops": 0,
+     "duration_min": 145,
+     "depart_time": "07:05",
+     "url": "https://www.google.com/travel/flights/search?tfs=QgIBAUgBmAEBGi4SCjIwMjYtMTItMjUoAEAASAhqBRIDVFBFcgUSA0lDTmoFEgNUU0FyBRIDR01QGi4SCjIwMjYtMTItMjcoAEAOSBdqBRIDSUNOcgUSA1RQRWoFEgNHTVByBRIDVFNB&hl=zh-TW&curr=TWD",
+     "options": [
+      {
+       "price": 40122,
+       "airline": "長榮航空",
+       "stops": 0,
+       "duration_min": 145,
+       "depart_time": "07:05",
+       "arrive_time": "10:30",
+       "from_airport": "TPE",
+       "to_airport": "ICN",
+       "via": [],
+       "airline_codes": [
+        "BR"
+       ],
+       "flight_numbers": [
+        "BR170"
+       ],
+       "google_best": false,
+       "recommended": true
+      },
+      {
+       "price": 45544,
+       "airline": "中華航空",
+       "stops": 0,
+       "duration_min": 150,
+       "depart_time": "07:50",
+       "arrive_time": "11:20",
+       "from_airport": "TPE",
+       "to_airport": "ICN",
+       "via": [],
+       "airline_codes": [
+        "CI"
+       ],
+       "flight_numbers": [
+        "CI160"
+       ],
+       "google_best": false,
+       "recommended": false
+      }
+     ],
+     "recommended": {
+      "price": 40122,
+      "airline": "長榮航空",
+      "stops": 0,
+      "duration_min": 145,
+      "depart_time": "07:05",
+      "arrive_time": "10:30",
+      "from_airport": "TPE",
+      "to_airport": "ICN",
+      "via": [],
+      "airline_codes": [
+       "BR"
+      ],
+      "flight_numbers": [
+       "BR170"
+      ],
+      "google_best": false,
+      "recommended": true
+     },
+     "median": 50796,
+     "samples": 38,
+     "change_pct": -21.0
+    }
+   ]
   },
   {
    "key": "TPE+TSA-BKK+DMK",
@@ -351,18 +493,198 @@
    "group": "聖誕節",
    "city": "曼谷",
    "alert_below": null,
-   "best": null,
-   "median_best": null,
-   "prev_best": null,
+   "best": {
+    "fare_key": "2026-12-25/2026-12-27",
+    "depart": "2026-12-25",
+    "return": "2026-12-27",
+    "price": 43776,
+    "airline": "中華航空",
+    "stops": 0,
+    "duration_min": 230,
+    "depart_time": "07:00",
+    "url": "https://www.google.com/travel/flights/search?tfs=QgIBAUgBmAEBGi4SCjIwMjYtMTItMjUoAEAASAhqBRIDVFBFcgUSA0JLS2oFEgNUU0FyBRIDRE1LGi4SCjIwMjYtMTItMjcoAEAOSBdqBRIDQktLcgUSA1RQRWoFEgNETUtyBRIDVFNB&hl=zh-TW&curr=TWD",
+    "options": [
+     {
+      "price": 43776,
+      "airline": "中華航空",
+      "stops": 0,
+      "duration_min": 230,
+      "depart_time": "07:00",
+      "arrive_time": "09:50",
+      "from_airport": "TPE",
+      "to_airport": "BKK",
+      "via": [],
+      "airline_codes": [
+       "CI"
+      ],
+      "flight_numbers": [
+       "CI833"
+      ],
+      "google_best": false,
+      "recommended": true
+     },
+     {
+      "price": 43888,
+      "airline": "THAI",
+      "stops": 0,
+      "duration_min": 235,
+      "depart_time": "07:55",
+      "arrive_time": "10:50",
+      "from_airport": "TPE",
+      "to_airport": "BKK",
+      "via": [],
+      "airline_codes": [
+       "TG"
+      ],
+      "flight_numbers": [
+       "TG637"
+      ],
+      "google_best": false,
+      "recommended": false
+     },
+     {
+      "price": 55996,
+      "airline": "長榮航空",
+      "stops": 0,
+      "duration_min": 245,
+      "depart_time": "08:25",
+      "arrive_time": "11:30",
+      "from_airport": "TPE",
+      "to_airport": "BKK",
+      "via": [],
+      "airline_codes": [
+       "BR"
+      ],
+      "flight_numbers": [
+       "BR211"
+      ],
+      "google_best": false,
+      "recommended": false
+     }
+    ],
+    "recommended": {
+     "price": 43776,
+     "airline": "中華航空",
+     "stops": 0,
+     "duration_min": 230,
+     "depart_time": "07:00",
+     "arrive_time": "09:50",
+     "from_airport": "TPE",
+     "to_airport": "BKK",
+     "via": [],
+     "airline_codes": [
+      "CI"
+     ],
+     "flight_numbers": [
+      "CI833"
+     ],
+     "google_best": false,
+     "recommended": true
+    },
+    "median": 43918,
+    "samples": 43,
+    "change_pct": -0.3
+   },
+   "median_best": 43918,
+   "prev_best": 38582,
    "fare_keys": [
     "2026-12-25/2026-12-27"
    ],
-   "last_seen": {
-    "price": 38582,
-    "fare_key": "2026-12-25/2026-12-27",
-    "t": "2026-12-06T20:34:19+00:00"
-   },
-   "fares": []
+   "last_seen": null,
+   "fares": [
+    {
+     "fare_key": "2026-12-25/2026-12-27",
+     "depart": "2026-12-25",
+     "return": "2026-12-27",
+     "price": 43776,
+     "airline": "中華航空",
+     "stops": 0,
+     "duration_min": 230,
+     "depart_time": "07:00",
+     "url": "https://www.google.com/travel/flights/search?tfs=QgIBAUgBmAEBGi4SCjIwMjYtMTItMjUoAEAASAhqBRIDVFBFcgUSA0JLS2oFEgNUU0FyBRIDRE1LGi4SCjIwMjYtMTItMjcoAEAOSBdqBRIDQktLcgUSA1RQRWoFEgNETUtyBRIDVFNB&hl=zh-TW&curr=TWD",
+     "options": [
+      {
+       "price": 43776,
+       "airline": "中華航空",
+       "stops": 0,
+       "duration_min": 230,
+       "depart_time": "07:00",
+       "arrive_time": "09:50",
+       "from_airport": "TPE",
+       "to_airport": "BKK",
+       "via": [],
+       "airline_codes": [
+        "CI"
+       ],
+       "flight_numbers": [
+        "CI833"
+       ],
+       "google_best": false,
+       "recommended": true
+      },
+      {
+       "price": 43888,
+       "airline": "THAI",
+       "stops": 0,
+       "duration_min": 235,
+       "depart_time": "07:55",
+       "arrive_time": "10:50",
+       "from_airport": "TPE",
+       "to_airport": "BKK",
+       "via": [],
+       "airline_codes": [
+        "TG"
+       ],
+       "flight_numbers": [
+        "TG637"
+       ],
+       "google_best": false,
+       "recommended": false
+      },
+      {
+       "price": 55996,
+       "airline": "長榮航空",
+       "stops": 0,
+       "duration_min": 245,
+       "depart_time": "08:25",
+       "arrive_time": "11:30",
+       "from_airport": "TPE",
+       "to_airport": "BKK",
+       "via": [],
+       "airline_codes": [
+        "BR"
+       ],
+       "flight_numbers": [
+        "BR211"
+       ],
+       "google_best": false,
+       "recommended": false
+      }
+     ],
+     "recommended": {
+      "price": 43776,
+      "airline": "中華航空",
+      "stops": 0,
+      "duration_min": 230,
+      "depart_time": "07:00",
+      "arrive_time": "09:50",
+      "from_airport": "TPE",
+      "to_airport": "BKK",
+      "via": [],
+      "airline_codes": [
+       "CI"
+      ],
+      "flight_numbers": [
+       "CI833"
+      ],
+      "google_best": false,
+      "recommended": true
+     },
+     "median": 43918,
+     "samples": 43,
+     "change_pct": -0.3
+    }
+   ]
   },
   {
    "key": "TPE+TSA-NRT+HND-2",
@@ -399,32 +721,13 @@
     "fare_key": "2026-12-24/2026-12-27",
     "depart": "2026-12-24",
     "return": "2026-12-27",
-    "price": 15879,
-    "airline": "台灣虎航",
+    "price": 16056,
+    "airline": "酷航",
     "stops": 0,
     "duration_min": 150,
-    "depart_time": "20:00",
+    "depart_time": "18:10",
     "url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQEaLhIKMjAyNi0xMi0yNCgAQBJIF2oFEgNUUEVyBRIDSUNOagUSA1RTQXIFEgNHTVAaLhIKMjAyNi0xMi0yNygAQA5IF2oFEgNJQ05yBRIDVFBFagUSA0dNUHIFEgNUU0E=&hl=zh-TW&curr=TWD",
     "options": [
-     {
-      "price": 15879,
-      "airline": "台灣虎航",
-      "stops": 0,
-      "duration_min": 150,
-      "depart_time": "20:00",
-      "arrive_time": "23:30",
-      "from_airport": "TPE",
-      "to_airport": "ICN",
-      "via": [],
-      "airline_codes": [
-       "IT"
-      ],
-      "flight_numbers": [
-       "IT602"
-      ],
-      "google_best": false,
-      "recommended": true
-     },
      {
       "price": 16056,
       "airline": "酷航",
@@ -442,10 +745,29 @@
        "TR872"
       ],
       "google_best": false,
+      "recommended": true
+     },
+     {
+      "price": 16467,
+      "airline": "台灣虎航",
+      "stops": 0,
+      "duration_min": 150,
+      "depart_time": "20:00",
+      "arrive_time": "23:30",
+      "from_airport": "TPE",
+      "to_airport": "ICN",
+      "via": [],
+      "airline_codes": [
+       "IT"
+      ],
+      "flight_numbers": [
+       "IT602"
+      ],
+      "google_best": false,
       "recommended": false
      },
      {
-      "price": 26134,
+      "price": 26125,
       "airline": "大韓航空",
       "stops": 0,
       "duration_min": 150,
@@ -465,30 +787,30 @@
      }
     ],
     "recommended": {
-     "price": 15879,
-     "airline": "台灣虎航",
+     "price": 16056,
+     "airline": "酷航",
      "stops": 0,
      "duration_min": 150,
-     "depart_time": "20:00",
-     "arrive_time": "23:30",
+     "depart_time": "18:10",
+     "arrive_time": "21:40",
      "from_airport": "TPE",
      "to_airport": "ICN",
      "via": [],
      "airline_codes": [
-      "IT"
+      "TR"
      ],
      "flight_numbers": [
-      "IT602"
+      "TR872"
      ],
      "google_best": false,
      "recommended": true
     },
     "median": 15026,
-    "samples": 48,
-    "change_pct": 5.7
+    "samples": 47,
+    "change_pct": 6.9
    },
    "median_best": 15026,
-   "prev_best": 15858,
+   "prev_best": 15879,
    "fare_keys": [
     "2026-12-24/2026-12-27"
    ],
@@ -498,32 +820,13 @@
      "fare_key": "2026-12-24/2026-12-27",
      "depart": "2026-12-24",
      "return": "2026-12-27",
-     "price": 15879,
-     "airline": "台灣虎航",
+     "price": 16056,
+     "airline": "酷航",
      "stops": 0,
      "duration_min": 150,
-     "depart_time": "20:00",
+     "depart_time": "18:10",
      "url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQEaLhIKMjAyNi0xMi0yNCgAQBJIF2oFEgNUUEVyBRIDSUNOagUSA1RTQXIFEgNHTVAaLhIKMjAyNi0xMi0yNygAQA5IF2oFEgNJQ05yBRIDVFBFagUSA0dNUHIFEgNUU0E=&hl=zh-TW&curr=TWD",
      "options": [
-      {
-       "price": 15879,
-       "airline": "台灣虎航",
-       "stops": 0,
-       "duration_min": 150,
-       "depart_time": "20:00",
-       "arrive_time": "23:30",
-       "from_airport": "TPE",
-       "to_airport": "ICN",
-       "via": [],
-       "airline_codes": [
-        "IT"
-       ],
-       "flight_numbers": [
-        "IT602"
-       ],
-       "google_best": false,
-       "recommended": true
-      },
       {
        "price": 16056,
        "airline": "酷航",
@@ -541,10 +844,29 @@
         "TR872"
        ],
        "google_best": false,
+       "recommended": true
+      },
+      {
+       "price": 16467,
+       "airline": "台灣虎航",
+       "stops": 0,
+       "duration_min": 150,
+       "depart_time": "20:00",
+       "arrive_time": "23:30",
+       "from_airport": "TPE",
+       "to_airport": "ICN",
+       "via": [],
+       "airline_codes": [
+        "IT"
+       ],
+       "flight_numbers": [
+        "IT602"
+       ],
+       "google_best": false,
        "recommended": false
       },
       {
-       "price": 26134,
+       "price": 26125,
        "airline": "大韓航空",
        "stops": 0,
        "duration_min": 150,
@@ -564,27 +886,27 @@
       }
      ],
      "recommended": {
-      "price": 15879,
-      "airline": "台灣虎航",
+      "price": 16056,
+      "airline": "酷航",
       "stops": 0,
       "duration_min": 150,
-      "depart_time": "20:00",
-      "arrive_time": "23:30",
+      "depart_time": "18:10",
+      "arrive_time": "21:40",
       "from_airport": "TPE",
       "to_airport": "ICN",
       "via": [],
       "airline_codes": [
-       "IT"
+       "TR"
       ],
       "flight_numbers": [
-       "IT602"
+       "TR872"
       ],
       "google_best": false,
       "recommended": true
      },
      "median": 15026,
-     "samples": 48,
-     "change_pct": 5.7
+     "samples": 47,
+     "change_pct": 6.9
     }
    ]
   },
@@ -601,7 +923,7 @@
     "fare_key": "2026-12-24/2026-12-27",
     "depart": "2026-12-24",
     "return": "2026-12-27",
-    "price": 14939,
+    "price": 17086,
     "airline": "中華航空",
     "stops": 0,
     "duration_min": 245,
@@ -609,7 +931,7 @@
     "url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQEaLhIKMjAyNi0xMi0yNCgAQBJIF2oFEgNUUEVyBRIDQktLagUSA1RTQXIFEgNETUsaLhIKMjAyNi0xMi0yNygAQA5IF2oFEgNCS0tyBRIDVFBFagUSA0RNS3IFEgNUU0E=&hl=zh-TW&curr=TWD",
     "options": [
      {
-      "price": 14939,
+      "price": 17086,
       "airline": "中華航空",
       "stops": 0,
       "duration_min": 245,
@@ -625,10 +947,10 @@
        "CI837"
       ],
       "google_best": false,
-      "recommended": true
+      "recommended": false
      },
      {
-      "price": 17925,
+      "price": 17936,
       "airline": "THAI",
       "stops": 0,
       "duration_min": 235,
@@ -644,10 +966,10 @@
        "TG635"
       ],
       "google_best": false,
-      "recommended": false
+      "recommended": true
      },
      {
-      "price": 19062,
+      "price": 19073,
       "airline": "長榮航空",
       "stops": 0,
       "duration_min": 235,
@@ -666,7 +988,7 @@
       "recommended": false
      },
      {
-      "price": 21394,
+      "price": 21405,
       "airline": "長榮航空",
       "stops": 0,
       "duration_min": 235,
@@ -686,30 +1008,30 @@
      }
     ],
     "recommended": {
-     "price": 14939,
-     "airline": "中華航空",
+     "price": 17936,
+     "airline": "THAI",
      "stops": 0,
-     "duration_min": 245,
-     "depart_time": "22:30",
-     "arrive_time": "01:35+1",
+     "duration_min": 235,
+     "depart_time": "18:50",
+     "arrive_time": "21:45",
      "from_airport": "TPE",
      "to_airport": "BKK",
      "via": [],
      "airline_codes": [
-      "CI"
+      "TG"
      ],
      "flight_numbers": [
-      "CI837"
+      "TG635"
      ],
      "google_best": false,
      "recommended": true
     },
-    "median": 17909,
-    "samples": 50,
-    "change_pct": -16.6
+    "median": 17911,
+    "samples": 49,
+    "change_pct": -4.6
    },
-   "median_best": 17909,
-   "prev_best": 17904,
+   "median_best": 17911,
+   "prev_best": 14939,
    "fare_keys": [
     "2026-12-24/2026-12-27"
    ],
@@ -719,7 +1041,7 @@
      "fare_key": "2026-12-24/2026-12-27",
      "depart": "2026-12-24",
      "return": "2026-12-27",
-     "price": 14939,
+     "price": 17086,
      "airline": "中華航空",
      "stops": 0,
      "duration_min": 245,
@@ -727,7 +1049,7 @@
      "url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQEaLhIKMjAyNi0xMi0yNCgAQBJIF2oFEgNUUEVyBRIDQktLagUSA1RTQXIFEgNETUsaLhIKMjAyNi0xMi0yNygAQA5IF2oFEgNCS0tyBRIDVFBFagUSA0RNS3IFEgNUU0E=&hl=zh-TW&curr=TWD",
      "options": [
       {
-       "price": 14939,
+       "price": 17086,
        "airline": "中華航空",
        "stops": 0,
        "duration_min": 245,
@@ -743,10 +1065,10 @@
         "CI837"
        ],
        "google_best": false,
-       "recommended": true
+       "recommended": false
       },
       {
-       "price": 17925,
+       "price": 17936,
        "airline": "THAI",
        "stops": 0,
        "duration_min": 235,
@@ -762,10 +1084,10 @@
         "TG635"
        ],
        "google_best": false,
-       "recommended": false
+       "recommended": true
       },
       {
-       "price": 19062,
+       "price": 19073,
        "airline": "長榮航空",
        "stops": 0,
        "duration_min": 235,
@@ -784,7 +1106,7 @@
        "recommended": false
       },
       {
-       "price": 21394,
+       "price": 21405,
        "airline": "長榮航空",
        "stops": 0,
        "duration_min": 235,
@@ -804,157 +1126,116 @@
       }
      ],
      "recommended": {
-      "price": 14939,
-      "airline": "中華航空",
+      "price": 17936,
+      "airline": "THAI",
       "stops": 0,
-      "duration_min": 245,
-      "depart_time": "22:30",
-      "arrive_time": "01:35+1",
+      "duration_min": 235,
+      "depart_time": "18:50",
+      "arrive_time": "21:45",
       "from_airport": "TPE",
       "to_airport": "BKK",
       "via": [],
       "airline_codes": [
-       "CI"
+       "TG"
       ],
       "flight_numbers": [
-       "CI837"
+       "TG635"
       ],
       "google_best": false,
       "recommended": true
      },
-     "median": 17909,
-     "samples": 50,
-     "change_pct": -16.6
+     "median": 17911,
+     "samples": 49,
+     "change_pct": -4.6
     }
    ]
   }
  ],
  "deals": [
   {
-   "fare_key": "2026-12-24/2026-12-27",
-   "depart": "2026-12-24",
+   "fare_key": "2026-12-25/2026-12-27",
+   "depart": "2026-12-25",
    "return": "2026-12-27",
-   "price": 14939,
-   "airline": "中華航空",
+   "price": 40122,
+   "airline": "長榮航空",
    "stops": 0,
-   "duration_min": 245,
-   "depart_time": "22:30",
-   "url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQEaLhIKMjAyNi0xMi0yNCgAQBJIF2oFEgNUUEVyBRIDQktLagUSA1RTQXIFEgNETUsaLhIKMjAyNi0xMi0yNygAQA5IF2oFEgNCS0tyBRIDVFBFagUSA0RNS3IFEgNUU0E=&hl=zh-TW&curr=TWD",
+   "duration_min": 145,
+   "depart_time": "07:05",
+   "url": "https://www.google.com/travel/flights/search?tfs=QgIBAUgBmAEBGi4SCjIwMjYtMTItMjUoAEAASAhqBRIDVFBFcgUSA0lDTmoFEgNUU0FyBRIDR01QGi4SCjIwMjYtMTItMjcoAEAOSBdqBRIDSUNOcgUSA1RQRWoFEgNHTVByBRIDVFNB&hl=zh-TW&curr=TWD",
    "options": [
     {
-     "price": 14939,
-     "airline": "中華航空",
+     "price": 40122,
+     "airline": "長榮航空",
      "stops": 0,
-     "duration_min": 245,
-     "depart_time": "22:30",
-     "arrive_time": "01:35+1",
+     "duration_min": 145,
+     "depart_time": "07:05",
+     "arrive_time": "10:30",
      "from_airport": "TPE",
-     "to_airport": "BKK",
+     "to_airport": "ICN",
      "via": [],
      "airline_codes": [
-      "CI"
+      "BR"
      ],
      "flight_numbers": [
-      "CI837"
+      "BR170"
      ],
      "google_best": false,
      "recommended": true
     },
     {
-     "price": 17925,
-     "airline": "THAI",
+     "price": 45544,
+     "airline": "中華航空",
      "stops": 0,
-     "duration_min": 235,
-     "depart_time": "18:50",
-     "arrive_time": "21:45",
+     "duration_min": 150,
+     "depart_time": "07:50",
+     "arrive_time": "11:20",
      "from_airport": "TPE",
-     "to_airport": "BKK",
+     "to_airport": "ICN",
      "via": [],
      "airline_codes": [
-      "TG"
+      "CI"
      ],
      "flight_numbers": [
-      "TG635"
-     ],
-     "google_best": false,
-     "recommended": false
-    },
-    {
-     "price": 19062,
-     "airline": "長榮航空",
-     "stops": 0,
-     "duration_min": 235,
-     "depart_time": "20:45",
-     "arrive_time": "23:40",
-     "from_airport": "TPE",
-     "to_airport": "BKK",
-     "via": [],
-     "airline_codes": [
-      "BR"
-     ],
-     "flight_numbers": [
-      "BR205"
-     ],
-     "google_best": false,
-     "recommended": false
-    },
-    {
-     "price": 21394,
-     "airline": "長榮航空",
-     "stops": 0,
-     "duration_min": 235,
-     "depart_time": "22:30",
-     "arrive_time": "01:25+1",
-     "from_airport": "TPE",
-     "to_airport": "BKK",
-     "via": [],
-     "airline_codes": [
-      "BR"
-     ],
-     "flight_numbers": [
-      "BR61"
+      "CI160"
      ],
      "google_best": false,
      "recommended": false
     }
    ],
    "recommended": {
-    "price": 14939,
-    "airline": "中華航空",
+    "price": 40122,
+    "airline": "長榮航空",
     "stops": 0,
-    "duration_min": 245,
-    "depart_time": "22:30",
-    "arrive_time": "01:35+1",
+    "duration_min": 145,
+    "depart_time": "07:05",
+    "arrive_time": "10:30",
     "from_airport": "TPE",
-    "to_airport": "BKK",
+    "to_airport": "ICN",
     "via": [],
     "airline_codes": [
-     "CI"
+     "BR"
     ],
     "flight_numbers": [
-     "CI837"
+     "BR170"
     ],
     "google_best": false,
     "recommended": true
    },
-   "median": 17909,
-   "samples": 50,
-   "change_pct": -16.6,
+   "median": 50796,
+   "samples": 38,
+   "change_pct": -21.0,
    "reasons": [
     "price_drop"
    ],
-   "route": "TPE+TSA-BKK+DMK-2",
+   "route": "TPE+TSA-ICN+GMP",
    "origin": "TPE/TSA",
-   "to": "BKK/DMK",
-   "name": "曼谷",
-   "group": "聖誕節2",
-   "city": "曼谷"
+   "to": "ICN/GMP",
+   "name": "首爾",
+   "group": "聖誕節",
+   "city": "首爾"
   }
  ],
  "errors": [
-  "TPE/TSA-ICN/GMP 2026-12-25/2026-12-27: 試了 6 次都失敗（GoogleBusyError: Google returned an error page）",
-  "TPE/TSA-BKK/DMK 2026-12-25/2026-12-27: 試了 6 次都失敗（GoogleBusyError: Google returned an error page）",
-  "TPE/TSA-NRT/HND 2026-12-24/2026-12-27: 試了 6 次都失敗（GoogleBusyError: Google returned an error page）",
-  "promo feed 首爾: HTTP Error 429: Too Many Requests"
+  "TPE/TSA-NRT/HND 2026-12-24/2026-12-27: 這組日期查不到符合條件的航班（例如沒有直飛）"
  ]
 }
