@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:31:40+00:00",
+ "updated_at": "2026-12-09T11:27:33+00:00",
  "items": [
   {
    "id": "fa35592db1c000ef",
@@ -446,42 +446,6 @@
     "ICN/GMP"
    ],
    "first_seen": "2026-11-12T07:14:08+00:00",
-   "notified": true
-  },
-  {
-   "id": "86ecf02bd7d97ccf",
-   "title": "Trip.com今日12PM搶！東京來回機票$11、大阪$399、福岡$599 雙11限時優惠！ - www.5news.com.hk",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0T1pLZmxPRjI0bTRCNW9tQWFQZ29UZUpOLUc1SGZsaFZlZUxVRkU5anhsLXlHMWdMOGM3aU5SMEtaejRBeFV1SUVtTGtYbnlWM2M5SkpCZ3NZcEVfLTV0S19Gci1DbnpPaDBZaDBGZFRvQlJvUmtN?oc=5",
-   "source": "www.5news.com.hk",
-   "published": "2026-11-11T02:57:31+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-11T06:26:47+00:00",
-   "notified": true
-  },
-  {
-   "id": "7e17afccae6b46b5",
-   "title": "雙11優惠｜Trip.com今日12PM搶！東京來回機票$11、大阪$399、福岡$599 雙11限時優惠！ - www.5news.com.hk",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0T1pLZmxPRjI0bTRCNW9tQWFQZ29UZUpOLUc1SGZsaFZlZUxVRkU5anhsLXlHMWdMOGM3aU5SMEtaejRBeFV1SUVtTGtYbnlWM2M5SkpCZ3NZcEVfLTV0S19Gci1DbnpPaDBZaDBGZFRvQlJvUmtN?oc=5",
-   "source": "www.5news.com.hk",
-   "published": "2026-11-11T02:57:31+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-17T20:57:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "9cb9db1ac4733f75",
-   "title": "雙11開搶！日韓機票、住宿11元起 曼谷、河內、胡志明市999元一口價 - Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNazhuQ1FWOVVsRmRnMkIzemp6NGdFUTRNQnBEbTVrYk9WMUs5VF9IMWlwc2lOMTlLMm84cEprZjV4ZW5PSlNxSFlGWFBvVWlFZjU2UFMtbVF1WV9ZZ21RMHBiSlZ1Uld5bW1oZGhkQkwtTXpVSFlzNjlxeVlhLXg3b3JVUC0yNlNEVzhNQlN6YzVMZktlck03bXR2WjRmX1lsRlhFYnBTVTVJb3dkdFNZMGs3MnlQUEh6RHNwS0ZLREZOeFVvRnZ3OFNtUmJ6d0gtV3ZtTWVLOHpDVGE4eXhVSnVtNThvV3I1aDQ1c3B2ZWlTeDFtTEl0NW9GaWxKU3Vvc0l5VlAtclJ1aHUzcENTQ2Zn?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-11-11T02:31:41+00:00",
-   "routes": [
-    "BKK/DMK"
-   ],
-   "first_seen": "2026-11-11T06:26:47+00:00",
    "notified": true
   }
  ]
