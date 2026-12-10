@@ -1,6 +1,18 @@
 {
- "updated_at": "2026-12-10T03:06:16+00:00",
+ "updated_at": "2026-12-10T22:49:33+00:00",
  "items": [
+  {
+   "id": "f67dd5efd328eed3",
+   "title": "大灣區航空GBA聖誕Mega Sale機票優惠！8折飛13個熱門航點 日本全線有份！東京/大阪/福岡 - U Travel",
+   "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQVk9nV3p3TmVsYV94dEtkNHlRdEROV2Q5Sm1YLXJQYmVmWElYcHpZYkNvYjlYUURoSmdkMU5KOUdoMHhsRDhQMDRLbmY1OEhNLXpJMDNXVXlPNXJxdjNDT0w2T0R4TXdFMkJfdTRVNGlJNGxNQjd4QndhVHEyckNUXzhCUHd1VVc4SmNOamNwMHRiakNOUFhJeGZUSGswSWQ2azRqWFBpYlhad0dqVFhVQlhvbUZYY0lSMm5XdTU5WEd1dTJOOS04YS1kejZqVU5ER1NEdzdWYThFaXNJNnpXWDhKbkhKbmhiUTU2aWxWR2tTM1B2R1NjVHpBbFdlLXNEdmZTWjBBY1BNUVRUakZWUWFTVU9vb3lVczJDUllkLW04bUFWd3pRY0E3aUY1OERyelZfYS10dWZoQ1F2UnJxLWlnRDNsdnp2VmVub3hVcFFacDl2QVY3cmxRSzBpNGNwem1veWtqU0d1Q3R2LUJhVDRPQm4zN21MaUhEbXh1STB3LVg5UUlYZ25KLVVoMnNfT3RQYU9yc1VZTkJzM3lsVHhnbVpvalBBS29SVmJUcjFrV3VQTDQ0RWZxZkdORUZxdjJOUEs2bWhkZzNnWGFOaWR3OW1fUWNObVZJUkVkNXJfS2s?oc=5",
+   "source": "U Travel",
+   "published": "2026-12-10T08:05:03+00:00",
+   "routes": [
+    "NRT/HND"
+   ],
+   "first_seen": "2026-12-10T22:49:33+00:00",
+   "notified": true
+  },
   {
    "id": "fa35592db1c000ef",
    "title": "飛首爾2,599元起！酷航「12/12全航線促銷」開搶，直飛東京、北海道搭波音787省荷包|旅遊 - WalkerLand 窩客島",
@@ -434,18 +446,6 @@
     "BKK/DMK"
    ],
    "first_seen": "2026-11-15T06:36:24+00:00",
-   "notified": true
-  },
-  {
-   "id": "1c0c4373559390e3",
-   "title": "雙11優惠｜Trip.com今日12PM搶！第二輪香港來回一口價台北$399、首爾$599！記得較定鬧鐘 - www.5news.com.hk",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjB4T1A5aW9iNy0wdGdjX0ZBUGJxQmFfbk5wdm1OV2FGWEhRX0FzU3NiUzJLdjJnX1V2TXh6Q1JVRkhnWk1kWWZoOThiNXo2MDB0SUhMak8ta3dFTHB5aFhkNnMyZGs0anMtREFuTVVTRHF4ZFlGemFlY0lXSHY5MjZCckh0c3B0ajczVmhZNXJ1QzVHTmk4?oc=5",
-   "source": "www.5news.com.hk",
-   "published": "2026-11-12T03:33:15+00:00",
-   "routes": [
-    "ICN/GMP"
-   ],
-   "first_seen": "2026-11-12T07:14:08+00:00",
    "notified": true
   }
  ]
