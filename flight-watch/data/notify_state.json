@@ -31,17 +31,16 @@
    ]
   },
   "TPE+TSA-ICN+GMP-2": {
-   "price": 17127,
+   "price": 17731,
    "keys": [
     "2026-12-24/2026-12-27"
    ]
   }
  },
  "summary": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "best": {
-   "TPE+TSA-BKK+DMK": 43856,
-   "TPE+TSA-ICN+GMP-2": 17127,
+   "TPE+TSA-ICN+GMP-2": 17731,
    "TPE+TSA-BKK+DMK-2": 17920
   }
  }
