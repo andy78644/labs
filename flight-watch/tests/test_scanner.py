@@ -246,6 +246,18 @@ class FlakyGoogle(unittest.TestCase):
             self.assertEqual(search_fare(P(), ["TPE"], ["NRT"], date(2026, 12, 25), None, 0, 2, errors), "fare")
         self.assertEqual((len(calls), errors, sleep.call_count), (3, [], 2))
 
+    def test_search_fare_counts_queries_that_never_worked(self):
+        from unittest import mock
+        from scanner.scan import search_fare
+
+        class P:
+            def search(self, *a):
+                raise RuntimeError("blocked")
+        errors, stats = [], {"failed": 0}
+        with mock.patch("scanner.scan.time.sleep"):
+            self.assertIsNone(search_fare(P(), ["TPE"], ["NRT"], date(2026, 12, 25), None, 0, 2, errors, None, stats))
+        self.assertEqual((stats["failed"], len(errors)), (1, 1))
+
     def test_failed_route_reports_no_fare_but_keeps_history(self):
         import json, tempfile
         from argparse import Namespace
@@ -276,6 +288,67 @@ class FlakyGoogle(unittest.TestCase):
             self.assertEqual(nrt["last_seen"]["price"], first["best"]["price"])
             hist = json.loads((d / "history.json").read_text())["routes"]["TPE-NRT"]
             self.assertEqual(len(hist), 1)   # the failed scan adds nothing to the history
+
+
+class BlockedScans(unittest.TestCase):
+    """Google sometimes blocks every query of one scan (seen on GitHub runners)."""
+
+    def setUp(self):
+        import tempfile
+        from pathlib import Path
+        self.tmp = tempfile.TemporaryDirectory()
+        self.d = Path(self.tmp.name)
+        (self.d / "config.yml").write_text(
+            "origin: TPE\nfail_after_empty_scans: 3\nroutes: [{to: NRT, dates: ['2099-01-01'], stay_nights: [2]},"
+            " {to: KIX, dates: ['2099-01-01'], stay_nights: [2]}, {to: ICN, dates: ['2099-01-01'], stay_nights: [2]}]\n"
+            "notify: {daily_summary: false}\n", encoding="utf-8")
+        self.argv = ["--config", str(self.d / "config.yml"), "--data-dir", str(self.d),
+                     "--provider", "demo", "--no-notify", "--skip-promos"]
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def blocked(self, calls=None):
+        from unittest import mock
+        from scanner import scan as scan_mod
+
+        def fail(p, o, ds, dep, ret, ms, delay, errors, opts=None, stats=None):
+            if calls is not None:
+                calls.append(ds)
+            stats["failed"] += 1
+            return None
+        return mock.patch.object(scan_mod, "search_fare", side_effect=fail)
+
+    def test_gives_up_early_when_every_query_fails(self):
+        import io
+        from contextlib import redirect_stderr, redirect_stdout
+        from scanner import scan as scan_mod
+        calls = []
+        with self.blocked(calls), redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            scan_mod.main(self.argv)
+        self.assertEqual(calls, [["NRT"], ["KIX"]])   # ICN is never asked
+
+    def test_only_a_run_of_empty_scans_fails(self):
+        import io, json
+        from contextlib import redirect_stderr, redirect_stdout
+        from scanner import scan as scan_mod
+        health = self.d / scan_mod.HEALTH_FILE
+        with redirect_stdout(io.StringIO()) as out, redirect_stderr(io.StringIO()):
+            with self.blocked():
+                scan_mod.main(self.argv)                 # 1st empty scan: warning only
+                scan_mod.main(self.argv)                 # 2nd
+            self.assertIn("::warning::", out.getvalue())
+            self.assertEqual(json.loads(health.read_text())["empty_streak"], 2)
+            scan_mod.main(self.argv)                     # a good scan resets the count
+            self.assertFalse(health.exists())
+            with self.blocked():
+                scan_mod.main(self.argv)
+                scan_mod.main(self.argv)
+                with self.assertRaises(SystemExit) as cm:   # 3rd in a row fails the run
+                    scan_mod.main(self.argv)
+        self.assertEqual(cm.exception.code, 1)
+        latest = json.loads((self.d / "latest.json").read_text())
+        self.assertTrue(all(r["fares"] for r in latest["routes"]))   # last good data kept
 
 
 class FlightFilters(unittest.TestCase):
