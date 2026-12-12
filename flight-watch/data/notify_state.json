@@ -1,19 +1,19 @@
 {
  "reported": {
   "TPE+TSA-NRT+HND": {
-   "price": 44682,
+   "price": 44770,
    "keys": [
     "2026-12-25/2026-12-27"
    ]
   },
   "TPE+TSA-ICN+GMP": {
-   "price": 45378,
+   "price": 45192,
    "keys": [
     "2026-12-25/2026-12-27"
    ]
   },
   "TPE+TSA-BKK+DMK": {
-   "price": 43856,
+   "price": 47064,
    "keys": [
     "2026-12-25/2026-12-27"
    ]
@@ -25,23 +25,26 @@
    ]
   },
   "TPE+TSA-BKK+DMK-2": {
-   "price": 16407,
+   "price": 17923,
    "keys": [
     "2026-12-24/2026-12-27"
    ]
   },
   "TPE+TSA-ICN+GMP-2": {
-   "price": 17085,
+   "price": 17731,
    "keys": [
     "2026-12-24/2026-12-27"
    ]
   }
  },
  "summary": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "best": {
+   "TPE+TSA-NRT+HND": 44770,
+   "TPE+TSA-ICN+GMP": 45192,
+   "TPE+TSA-BKK+DMK": 47064,
    "TPE+TSA-ICN+GMP-2": 17731,
-   "TPE+TSA-BKK+DMK-2": 17920
+   "TPE+TSA-BKK+DMK-2": 17923
   }
  }
 }
