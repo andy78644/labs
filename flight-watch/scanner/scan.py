@@ -88,6 +88,28 @@ class NoFaresError(RuntimeError):
     pass
 
 
+HEALTH_FILE = "scan_health.json"
+
+
+def record_empty_scan(data_dir, cfg, now, reason):
+    """Count scans in a row that got no fares at all. Google sometimes blocks
+    every query of one scan and lets the next one through, so a single empty
+    scan is only a warning. Returns True once the run of empty scans is long
+    enough (fail_after_empty_scans) that the scan should fail loudly."""
+    path = Path(data_dir) / HEALTH_FILE
+    health = load_json(path, {})
+    streak = health.get("empty_streak", 0) + 1
+    save_json(path, {"empty_streak": streak, "since": health.get("since") or now.isoformat(),
+                     "last_error": str(reason)})
+    return streak >= cfg.get("fail_after_empty_scans", 3)
+
+
+def clear_empty_scans(data_dir):
+    path = Path(data_dir) / HEALTH_FILE
+    if path.exists():
+        path.unlink()
+
+
 def load_config(path):
     return yaml.safe_load(Path(path).read_text(encoding="utf-8"))
 
@@ -119,8 +141,9 @@ def parse_codes(value):
     return codes
 
 
-def search_fare(provider, origins, dests, dep, ret, max_stops, delay, errors, opts=None):
-    """One query with a single retry. Errors are appended, never raised."""
+def search_fare(provider, origins, dests, dep, ret, max_stops, delay, errors, opts=None, stats=None):
+    """One query, retried on errors. Errors are appended, never raised.
+    stats["failed"] counts queries that still failed after every retry."""
     label = f"{'/'.join(origins)}-{'/'.join(dests)} {fare_key(dep, ret)}"
     # Google often answers with a momentary error page (about 1 in 3 queries
     # in testing); waiting a few seconds and asking again almost always works.
@@ -138,6 +161,8 @@ def search_fare(provider, origins, dests, dep, ret, max_stops, delay, errors, op
             if attempt < len(waits):
                 time.sleep(waits[attempt])
     errors.append(f"{label}: 試了 {len(waits) + 1} 次都失敗（{type(last).__name__}: {last}）")
+    if stats is not None:
+        stats["failed"] = stats.get("failed", 0) + 1
     return None
 
 
@@ -168,14 +193,22 @@ def run(args):
     alerts_cfg = cfg.get("alerts", {})
 
     out_routes, all_deals, errors = [], [], []
+    stats = {"failed": 0}
+    give_up = cfg.get("give_up_after_failures", 2)
     for route in routes:
         key, r_origin = route["key"], route["origin"]
         search = route_search(cfg, route)
         delay = search.get("delay_seconds", 2)
         fares = []
         for dep, ret in trip_dates(search, today):
+            if give_up and stats["failed"] >= give_up and not any(r["fares"] for r in out_routes) and not fares:
+                # Every query so far failed after all its retries: Google is blocking
+                # this run. Stop instead of spending minutes on the remaining dates.
+                print("\n".join(["Errors:"] + errors), file=sys.stderr)
+                raise NoFaresError(f"Gave up after {stats['failed']} queries failed and none returned fares: "
+                                   "the provider is probably blocked or broken.")
             fare = search_fare(provider, route["origins"], route["dests"], dep, ret, search.get("max_stops"),
-                               delay, errors, filter_opts(search))
+                               delay, errors, filter_opts(search), stats)
             if fare:
                 fares.append(fare_row(dep, ret, fare))
             if args.provider != "demo":
@@ -344,11 +377,23 @@ def main(argv=None):
     p.add_argument("--dry-run", action="store_true", help="do not write files or notify")
     p.add_argument("--no-notify", action="store_true")
     p.add_argument("--skip-promos", action="store_true")
+    args = p.parse_args(argv)
     try:
-        run(p.parse_args(argv))
+        run(args)
     except NoFaresError as e:
         print(e, file=sys.stderr)
-        sys.exit(1)
+        if args.dry_run:
+            sys.exit(1)
+        cfg = load_config(args.config)
+        now = datetime.now(timezone.utc).replace(microsecond=0)
+        if record_empty_scan(args.data_dir, cfg, now, e):
+            sys.exit(1)
+        # "::warning::" shows as a yellow annotation on the GitHub Actions run.
+        print(f"::warning::No fares this scan ({e}). Kept the last good data; "
+              "the scan fails if this keeps happening.")
+        return
+    if not args.dry_run:
+        clear_empty_scans(args.data_dir)
 
 
 if __name__ == "__main__":

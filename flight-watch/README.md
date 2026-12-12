@@ -144,7 +144,7 @@ python3 -m http.server 8000                             # dashboard at http://lo
 ## Cost and limits
 
 - **No API key is needed.** Fares come from Google Flights through the open-source [`fast-flights`](https://github.com/AWeirdDev/fast-flights) scraper. It is an unofficial interface: Google can change its page or rate-limit you, and prices can differ a little from what you see at checkout. The scanner waits `delay_seconds` between requests. With the default config, a scan is 44 requests and takes about 3 minutes.
-- **If Google blocks the GitHub runners**, a scan with zero fares fails loudly and leaves the last good data in place. In that case, run the scanner on your own machine with cron, or add another provider in `scanner/providers.py`. A provider is one class with a `search()` method.
+- **If Google blocks the GitHub runners**, a scan with zero fares leaves the last good data in place. It stops after `give_up_after_failures` failed queries instead of retrying every date. One blocked scan only adds a warning to the run; the run fails once `fail_after_empty_scans` scans in a row got no fares (the count is in `data/scan_health.json`). If that keeps happening, run the scanner on your own machine with cron, or add another provider in `scanner/providers.py`. A provider is one class with a `search()` method.
 - **Promotions come from news headlines**, not from airline sites, so a sale shows up once a news site writes about it (usually the same day for big sales). Google News RSS is for personal, non-commercial feed reading. That fits this use, but don't republish the feed.
 - **Scan frequency vs. repo size:** each scan adds one small commit. Every 6 hours, the data stays well under 1 MB with 180 days of history.
 

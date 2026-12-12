@@ -46,3 +46,8 @@ notify:
   timezone: Asia/Taipei
 
 history_days: 180        # older scans are pruned from data/history.json
+
+# When Google blocks a scan, every query fails. These keep one blocked scan
+# from failing the GitHub Actions run (see data/scan_health.json).
+give_up_after_failures: 2   # stop a scan early once this many queries failed and none got fares
+fail_after_empty_scans: 3   # fail the run only after this many scans in a row got no fares
