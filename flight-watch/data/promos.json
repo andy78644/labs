@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T14:11:10+00:00",
+ "updated_at": "2026-12-15T13:58:00+00:00",
  "items": [
   {
    "id": "f67dd5efd328eed3",
@@ -409,30 +409,6 @@
     "NRT/HND"
    ],
    "first_seen": "2026-11-19T20:39:50+00:00",
-   "notified": true
-  },
-  {
-   "id": "6c9377ae3b375592",
-   "title": "Uber Eats登台10周年送東京機票、iPhone 18　還有買1送1優惠 - ETtoday新聞雲",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNdnpwSFdpQjN0Z21OVDhkSEdTUnEyM19FcVNKQ3BQX0wta3g3alIyQm5JWWx1SlBJTFFCN1dPSHFwWHRIcDJaVm13U0dIVjZmaW92RHFvVVFlanRpYUHSAUtBVV95cUxNUWdJSW1ZNk1HTW9RVFNVQ3ZhZjhXVE1YOUp3MTNFMkZEV3pIZFlJQ3k5SDZleUo0azdIME9saVZudkdqTGpiUElMTDA?oc=5",
-   "source": "ETtoday新聞雲",
-   "published": "2026-11-17T10:17:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-17T20:57:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "e40c6ee7a128a849",
-   "title": "Uber Eats登台10周年送東京機票、iPhone 18 還有買1送1優惠 - ETtoday新聞雲",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNdnpwSFdpQjN0Z21OVDhkSEdTUnEyM19FcVNKQ3BQX0wta3g3alIyQm5JWWx1SlBJTFFCN1dPSHFwWHRIcDJaVm13U0dIVjZmaW92RHFvVVFlanRpYUE?oc=5",
-   "source": "ETtoday新聞雲",
-   "published": "2026-11-17T10:17:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-25T08:38:44+00:00",
    "notified": true
   }
  ]
