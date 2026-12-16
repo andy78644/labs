@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:58:00+00:00",
+ "updated_at": "2026-12-16T08:36:23+00:00",
  "items": [
   {
    "id": "f67dd5efd328eed3",
@@ -345,66 +345,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfeDZ0Y3daSnQ3RlU2QW1hN3ZqR2E3QmNkSll4NHBXbmdWRGstbklqVEUxREh2UTdGcTZPQ1lxQ0gzUmFWTEZXSm1xcGZGTVI4Z2dobXMtaw?oc=5",
    "source": "食尚玩家",
    "published": "2026-11-18T11:17:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-19T20:39:50+00:00",
-   "notified": true
-  },
-  {
-   "id": "1c9487df4d9cebc9",
-   "title": "台灣虎航明年春節包機高雄直飛東京羽田 週五機票優惠最低999元 | 生活焦點 | 要聞 - NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxYnVRaFc5b0dGOEluUUFSYmtsTE5VeUV6MVBMNVh3R0VKX3hJSTlwNUlJUGw1bUxCcGQxMWtmbE1SVXpFaUoxV2x2aFU?oc=5",
-   "source": "NOWnews今日新聞",
-   "published": "2026-11-18T08:00:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-29T20:33:34+00:00",
-   "notified": true
-  },
-  {
-   "id": "b8a20a1be436ecc9",
-   "title": "台灣虎航春節加開「高雄直飛東京羽田」天天飛15天　機票999元起開搶 - 三立新聞網SETN.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wNC13a1JYdXVyc3FzeE13SDRkZ3BCdEs0Unl4T0hIdDg1MzFoSUpGdXVJZEFoX2F3OENOcWhUQmtBU0RFQXE4b2lRYUbSAV9BVV95cUxNSUlIeEJzRm1HSlFzSFl3Y2s5YnBvcHVIV19yN2VVWkwxTUFyNVhpN1hSUHg2QklmNXZPR1Z2ZV9ZUGh1cFd1UWVtUFJkZ1NneVg1Vl9jU1BDSHQwZFhtOA?oc=5",
-   "source": "三立新聞網SETN.com",
-   "published": "2026-11-18T07:29:47+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-19T07:28:51+00:00",
-   "notified": true
-  },
-  {
-   "id": "b48120e93ce0d157",
-   "title": "大灣區航空GBA突發機票優惠！8折起飛東京/大阪/台北等12熱門航點 包20kg寄艙行李！ - U Travel",
-   "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPZ2NfT0k0a3dQOW1ONjJoZVpDaDZnWno0VWJoWFR3T3dBMVlCRk5LOWFlNmE2Yi1DTHFKR0RsM3ItZVNYcWp6VUlpSWFZQ1VaeWZjcGNMNXdlVk12WTNsU0pQdEE2QlFHSUpra3pyM0phSjctQ1ZZcGl2MFJ2bDNoQTNiVzJuWFNsNDFYaHozLUJ0T2NSbDFqTm16akhuNHM4SnZrSWFJZXNVOUhJb3pmOGRXdlFhY2puRXRYS3dhTkd0TUFvOTlYY2JIQW9NSnVVdUxJc2cwZUo5eUR2RHZKdWJpb2M5RWcwS2djU3pyU0VvRDBpSFh4NVBkdzhXUU5oY3o3b0hjRVo1TGV5ZEZLYU12cElMV01tYmZlNUtxMlNRZFFaeElxdlRab1NCMXJIMzVWLU5tQmxKUlVxNmEzbThJdHIxU2hHVE5wd0drSnIzRURHRW5sNEhEeHRKQ2pjai1UWDBoc3dNMmxRZkUtTk1sY19mRFFlQjEwX1V4anpiaTdOM2ZsOTN6cTNqVmFsY1FTMFFBZ1lYWnp6a3JaYkxWa2NsNHlQODNzVkNiekpoLUVpaHlJa0puTkplS0JQSkVmZlFVSks2b2U3ckE?oc=5",
-   "source": "U Travel",
-   "published": "2026-11-18T06:20:23+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-18T07:31:28+00:00",
-   "notified": true
-  },
-  {
-   "id": "9a00ffa299b22e80",
-   "title": "台灣虎航明年春節包機高雄直飛東京羽田　週五機票優惠最低999元 - NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5na09HTExqNnF1NlRrOFZOV2VMb0RMQ0tRdmVXMDlaeTdQSWZHMWg0akp6ZzctOENEekRvemdJazFMTGprdnZ4TWt2bHBlTjB0UVHSAVJBVV95cUxOZ2tPR0xMajZxdTZUazhWTldlTG9ETENLUXZlVzA5Wnk3UElmRzFoNGpKemc3LThDRHpEb3pnSWsxTExqa3Z2eE1rdmxwZU4wdFFR?oc=5",
-   "source": "NOWnews今日新聞",
-   "published": "2026-11-18T02:33:12+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-18T07:31:28+00:00",
-   "notified": true
-  },
-  {
-   "id": "7076f7eb36ad7857",
-   "title": "台灣虎航「高雄－東京羽田」春節包機！11/20全航線999元機票促銷 - NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1czhwOXlKLWZJSkdteGZsZmdqZU5aY3VVNHVDU0xMUG1uMUVNdW1WZDF3ckJhWHp4VzZVSnlJNHVqUFZ6b3B1UUo1STHSAVJBVV95cUxPMU9MNl9VUEE1b0wtQ2JfdF8xVGNWQzVCY2pnTWllQWk5MWlPa2V5ZU9pb3lxYlBHek84R1JQMWdsckZIWEw4Sk9hZnA2RlRPbk1B?oc=5",
-   "source": "NOWnews今日新聞",
-   "published": "2026-11-18T02:31:37+00:00",
    "routes": [
     "NRT/HND"
    ],
