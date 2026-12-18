@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T08:36:23+00:00",
+ "updated_at": "2026-12-18T05:27:06+00:00",
  "items": [
   {
    "id": "f67dd5efd328eed3",
@@ -313,42 +313,6 @@
     "NRT/HND"
    ],
    "first_seen": "2026-11-29T20:33:34+00:00",
-   "notified": true
-  },
-  {
-   "id": "d8bd7c111906a04a",
-   "title": "10:00開搶！虎航「全航線999元起」TTF線上旅展　搶高雄直飛東京 - NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0UVl0VHZoZHk0WkZfWWRVVnNiVk9rbXlGNnEwVmRIdUVZMENOX2dhak53NmR0TjI5eHBtSWlrUTBjTHpVZFl2R0dTQW1hQWtFR0HSAVJBVV95cUxQdFFZdFR2aGR5NFpGX1lkVVZzYlZPa215RjZxMFZkSHVFWTBDTl9nYWpOdzZkdE4yOXhwbUlpa1EwY0x6VWRZdkdHU0FtYUFrRUdB?oc=5",
-   "source": "NOWnews今日新聞",
-   "published": "2026-11-19T21:03:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-21T19:18:12+00:00",
-   "notified": true
-  },
-  {
-   "id": "119cfda85374d95d",
-   "title": "台灣虎航「高雄－東京羽田」春節包機！11/20全航線999元機票促銷 | 美食旅遊 | 生活 - NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1czhwOXlKLWZJSkdteGZsZmdqZU5aY3VVNHVDU0xMUG1uMUVNdW1WZDF3ckJhWHp4VzZVSnlJNHVqUFZ6b3B1UUo1STE?oc=5",
-   "source": "NOWnews今日新聞",
-   "published": "2026-11-19T15:26:47+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-21T19:18:12+00:00",
-   "notified": true
-  },
-  {
-   "id": "e1ea00453ab4466d",
-   "title": "虎航全航線「999元機票」這天開搶！高雄首飛東京羽田，加碼香港機加酒７折 - 食尚玩家",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfeDZ0Y3daSnQ3RlU2QW1hN3ZqR2E3QmNkSll4NHBXbmdWRGstbklqVEUxREh2UTdGcTZPQ1lxQ0gzUmFWTEZXSm1xcGZGTVI4Z2dobXMtaw?oc=5",
-   "source": "食尚玩家",
-   "published": "2026-11-18T11:17:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-19T20:39:50+00:00",
    "notified": true
   }
  ]

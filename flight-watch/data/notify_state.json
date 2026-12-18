@@ -1,7 +1,7 @@
 {
  "reported": {
   "TPE+TSA-NRT+HND": {
-   "price": 50020,
+   "price": 50344,
    "keys": [
     "2026-12-25/2026-12-27"
    ]
@@ -38,12 +38,9 @@
   }
  },
  "summary": {
-  "date": "2026-12-16",
+  "date": "2026-12-18",
   "best": {
-   "TPE+TSA-NRT+HND": 50020,
-   "TPE+TSA-ICN+GMP": 46354,
-   "TPE+TSA-NRT+HND-2": 35068,
-   "TPE+TSA-ICN+GMP-2": 17447
+   "TPE+TSA-NRT+HND": 50344
   }
  }
 }
