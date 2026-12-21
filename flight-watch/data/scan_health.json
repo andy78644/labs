@@ -1,5 +1,5 @@
 {
- "empty_streak": 8,
+ "empty_streak": 9,
  "since": "2026-12-18T22:01:25+00:00",
- "last_error": "No fares at all: the provider is probably blocked or broken."
+ "last_error": "Gave up after 2 queries failed and none returned fares: the provider is probably blocked or broken."
 }
