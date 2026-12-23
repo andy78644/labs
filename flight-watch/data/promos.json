@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-18T12:49:56+00:00",
+ "updated_at": "2026-12-23T22:59:07+00:00",
  "items": [
+  {
+   "id": "1fc15c657ac02a66",
+   "title": "中華航空突發日韓機票優惠！$1490起飛東京/札幌/首爾等9大航點 包23KG行李 - U Travel",
+   "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPR0d2VjdMcTJLZ2lrV2pMSW5Fa3JfZDNzMi1Vb1hRdkNqc08zMGdaVmxiNi1rQUJyNEJVeGNuODN1dmFyMGV4bXpBSFE0aDhVWUxSQlFMLVNCYXpfOFhGazRvaWdRRTNNaVh3NGVaclNSYmJvSUo1R0lsamgySEhBbW5kNXVmUXlNME10MVNJZXpsWk9TcmtrVVZYWnhkdkh3YU9veUhxMzAyM0FValVGdHJ4Q0FQMmJiX01KWWVabEFON2o3YnhhVks3NXhkWTdWbUNpcWhwanhsNVNyMllodXB5MmROTDFfMlgxdUx5anZWZlk5d3hldlpEUmgtRldYMlRpOXZkRjJEb2toRTlBZV9sUUZBYS1XWS1ObVdWblk2MzN2RWcycWhWWkdPek9LQWZINFB0UG13ZzVsZjUwTVgwWm1ORTVsNHFObGtBMGVBcDVJZGJOeGNoS2NoQW95d3R1eE0yeEhaUnFxZWF4TXNiV051TVB6d2N4WERkN0Z4VUs0a0JDQ2s0dDBwNG00VW5PRTl0Wmw4bEVKX2ZBYjY5eUN4QQ?oc=5",
+   "source": "U Travel",
+   "published": "2026-12-23T03:58:12+00:00",
+   "routes": [
+    "NRT/HND",
+    "ICN/GMP"
+   ],
+   "first_seen": "2026-12-23T22:59:07+00:00",
+   "notified": true
+  },
   {
    "id": "f67dd5efd328eed3",
    "title": "大灣區航空GBA聖誕Mega Sale機票優惠！8折飛13個熱門航點 日本全線有份！東京/大阪/福岡 - U Travel",
@@ -277,30 +290,6 @@
     "NRT/HND"
    ],
    "first_seen": "2026-11-30T08:27:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "5cbeea274692e75b",
-   "title": "港航周二激賞飛｜香港航空平機票凌晨開搶！台北來回$230起、首爾$600起 包23kg寄艙行李 - U Travel",
-   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNT0JGUmYtaHk3dmdCdFVYWmNxc0pLYWJZRnl5ZTU0dm83eVJDSVNfd2xLcHo1VVZnQkZCdGVEWElkWER2ZG5jWTdIbDBJU0VsSXp1UTBUSjEyUU0tQkY4TDFpVzl3ZWFOY3dKNFNzTVJKa0FtUUk1U0FveXZDRlRsZkstbzJva1RYdG12X0s2LVlOOWRINWQ4VFl0elRNdmF3V3hDWndqRXVSTmkxWlB6NTQxRTkxVW5seGhCc1pIeFdGRHppaFNKUGVsQ0hsLU1QdnJQRFZwazNxeldBcXk5ODhkSlVoZ2RveW5SRGNzQ05ndGxoXzBNNGFieXgyU0psQzNQaDUtbVRkYlVNTHhkRUdrWWl1akFqVElJbDlVVjhoTWVHOHc2QVFZaDhTVXh0ZWJ0WmUxcFVGenNPTGVWby1yZHpEOVcwU0luTDZGUGVZQ2pHYzhxa1pzQlVIVmlJOW5PYXQxRmpuMVBMVnZlbGtJTkVVNnZMRnJQNlRNckJWSUludi1pa1RhTm44d3NOWkRTbXQ5NVdINGFsX2FsUXd4NHgwZnRFV1l6LWhUSWlzSFNSSnFSUEw3SHV1V29ScGllUk1kaUhSaUNUZHp0cUgxRHVkZFk?oc=5",
-   "source": "U Travel",
-   "published": "2026-11-23T04:24:21+00:00",
-   "routes": [
-    "ICN/GMP"
-   ],
-   "first_seen": "2026-11-23T07:42:36+00:00",
-   "notified": true
-  },
-  {
-   "id": "52c62fffa7fbbc2e",
-   "title": "國泰航空限時機票優惠！三人同行起可享高達75折 涵蓋東京大阪等29航點！即睇優惠碼 - U Travel",
-   "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQWl9kZ191RmUycnRTYkxXcGpaNVl0bU13cDQwSFVrbERxN0xTZG5nOWdGdnN2clFkRGxjZnU4anRHMTFyMlVJT0tiZWgwNy13bTdLZ2xOdkZVZDFwRHExLTlQOV9qV0IxX1UyZFBtQVhnYkh6RXVMY1FuaWxoaXlKN0VMWFltZW81cVVaQmprOTRKLTVuSlBDSG0zVWZCSVdoVURWOG02OTBsUWdfZm01eEIxWHp5LUFxbzVBTlFCT0VoUW13M0lkSUE3Mk1TTG1VT2J2Wk8tTGtZa0FBdDJzSDctU0cteFc4VmFnMjhLOG42cm9UNXdrTXZpQ1VGczd3bWhBR2tUa1lRdDdNNTQzVnBvclFuTXRuMC0tTDlGSG4wenBaT082akhCNnlOSDROTGxNcmlfMXF6OEU0OUhJTS16NkVUSXRySlFfY2MwQXIwbURnNzlKSkgxX3lvdWoyRm9EbkF6NzFQdU9KbW5GR0JoYTRpTDJSVzJyTjBJSmFYWnJpOV9BSVhWQUJRNE1yS21lU0F3cy1SYkRiTXJBYXdLRnRLWElzNVV0SE1FNDRXTl9nWERJTldDenpKZHltOHB3MzI2Tmhwc1ltTnF1ZnVsekNjNjJfbTVnOWpXVlAzZVpqSHpaVHpoX1BqZ0JiT1JzT3B3?oc=5",
-   "source": "U Travel",
-   "published": "2026-11-22T08:00:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-12-01T02:10:18+00:00",
    "notified": true
   }
  ]
