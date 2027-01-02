@@ -1,6 +1,18 @@
 {
- "updated_at": "2026-12-23T22:59:07+00:00",
+ "updated_at": "2027-01-02T06:23:40+00:00",
  "items": [
+  {
+   "id": "52c62fffa7fbbc2e",
+   "title": "國泰航空限時機票優惠！三人同行起可享高達75折 涵蓋東京大阪等29航點！即睇優惠碼 - U Travel",
+   "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQWl9kZ191RmUycnRTYkxXcGpaNVl0bU13cDQwSFVrbERxN0xTZG5nOWdGdnN2clFkRGxjZnU4anRHMTFyMlVJT0tiZWgwNy13bTdLZ2xOdkZVZDFwRHExLTlQOV9qV0IxX1UyZFBtQVhnYkh6RXVMY1FuaWxoaXlKN0VMWFltZW81cVVaQmprOTRKLTVuSlBDSG0zVWZCSVdoVURWOG02OTBsUWdfZm01eEIxWHp5LUFxbzVBTlFCT0VoUW13M0lkSUE3Mk1TTG1VT2J2Wk8tTGtZa0FBdDJzSDctU0cteFc4VmFnMjhLOG42cm9UNXdrTXZpQ1VGczd3bWhBR2tUa1lRdDdNNTQzVnBvclFuTXRuMC0tTDlGSG4wenBaT082akhCNnlOSDROTGxNcmlfMXF6OEU0OUhJTS16NkVUSXRySlFfY2MwQXIwbURnNzlKSkgxX3lvdWoyRm9EbkF6NzFQdU9KbW5GR0JoYTRpTDJSVzJyTjBJSmFYWnJpOV9BSVhWQUJRNE1yS21lU0F3cy1SYkRiTXJBYXdLRnRLWElzNVV0SE1FNDRXTl9nWERJTldDenpKZHltOHB3MzI2Tmhwc1ltTnF1ZnVsekNjNjJfbTVnOWpXVlAzZVpqSHpaVHpoX1BqZ0JiT1JzT3B3?oc=5",
+   "source": "U Travel",
+   "published": "2027-01-01T06:12:28+00:00",
+   "routes": [
+    "NRT/HND"
+   ],
+   "first_seen": "2027-01-02T06:23:40+00:00",
+   "notified": true
+  },
   {
    "id": "1fc15c657ac02a66",
    "title": "中華航空突發日韓機票優惠！$1490起飛東京/札幌/首爾等9大航點 包23KG行李 - U Travel",
@@ -85,211 +97,6 @@
     "NRT/HND"
    ],
    "first_seen": "2026-12-06T20:34:19+00:00",
-   "notified": true
-  },
-  {
-   "id": "644e0a12185fb3d3",
-   "title": "AirAsia平機票優惠｜AirAsia全線機票75折飛曼谷沙巴 限時兩日快閃65折+$0手續費改期 - 香港經濟日報HKET",
-   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQT05KaUFCSFkxU280WS03UndxZnZodExpWnEtNVVhMzF0c2NWOGxDdTRhcktWZThuVF9nR2ozZE93UjV5WXFxMVNtOFVJclZPM1h1ZnZSdVcwWVVoWmJrVEE2Y0RHM0ZiTnpNM0xPZ0xZZE9PUGpSdWZoTmJHTDdQR2kxMjI3a25CZVlHWWxWWEpIVUt1QmJPV3hRNDlJZDRxcEtQN2w5d1UxNVJ5QnBJSEM0VTZSM243NDFFb0tVYmNLRkZ1TTZFVXhmRWMwUS1hX1E5R0ltdU1NVU1oSnMtMEVMV0hRV0xlQTFmdUtkVjBHakxTNk1Mb1JqNGlXUUNQWWtkQm45bEtJekV2c3cyNUhjWjZBQUVOWGRsNVBQcktudWlBbEltZUtZM1BUa3RnNVY5cTF5LXYtRDJJSjZ1MmJqS0hmVE1pd09zM0tJM2pyOXNBQkhBdkNNV09OODlmR1EzMFFNVjFGOGp3VjJIN09RMmNmNnhZRi1uZVZEelBjN29IWHFuQ0twUnF3dnNVX1EzcW95ejVlY01kcU03T19GTmtLVUZlSG5QS1FQTkk4eU1kdWQ5Tm5idnNaNnNzazRWZnhpLTVyanJ5TnpZOGt4Ulg4bDQ?oc=5",
-   "source": "香港經濟日報HKET",
-   "published": "2026-12-02T11:35:30+00:00",
-   "routes": [
-    "BKK/DMK"
-   ],
-   "first_seen": "2026-12-03T07:27:23+00:00",
-   "notified": true
-  },
-  {
-   "id": "a2c2905952db5af9",
-   "title": "東京、雪梨機票買一送一！雄獅旅遊×星宇航空今天開搶，熊本、香港來回2,888元起 | ELLE - Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPczU2RWk5RHF6M3RkcHlweG5fWkhwQnpzVFcxWkNkQUg5VWpCd3ctMnhyZTlidXAwSFhQcnRhWkdJY0tLUXBCU0lvdHl1U0NMdkkxdEoxd3FpdHNZMkJrdjNDUG8xVXp1dDg5UDVLVkJiM0F4MWxSazlOOVFLZ3pQaHdHM1FpTnpDTGtMSUIwZHFBTWJkTTJacGtobE5lNER3MnQxcVpaYXJsSHhvRGhNYkp6QkxmTXdMRm9OdXBNY1VVcEpJdHAtWVlkbXlaRk82TWFFR1d3bGZPWk0wbWNucXVPbDZVT3ZwZU40U1U0YUdDRkJzY2hiVldtc0s0V21BeE5OVGo5a2hicVFGRmVsZEtWUWFhNlNsN1liMHJreG5kYnlKNml6ZXV6Y05aTURCejVYS200eS05MEJhU2lkTmFMYU9YUTZ5?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-12-01T14:42:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-12-02T02:37:32+00:00",
-   "notified": true
-  },
-  {
-   "id": "80f8fda227f1208f",
-   "title": "機票買一送一開搶！東京、雪梨都能飛 指定航點2888元 - 記者爆料網",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4dEFvajZzcVdISm4xYVhURC16YkwyRXd5dmpVTXFtMUwwVUhmbHdHQU5pOHRpbWdUb1VmRGlkdmFyNjZGdmJNZ3hLQkZvUQ?oc=5",
-   "source": "記者爆料網",
-   "published": "2026-12-01T04:00:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-12-02T02:37:32+00:00",
-   "notified": true
-  },
-  {
-   "id": "7ad10641952a4514",
-   "title": "東京、雪梨機票買一送一！雄獅旅遊×星宇航空今天開搶，熊本、香港來回2,888元起 - ELLE",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnTTlENHotYlUzTGt6c2VVdF9PNGVMbVY3YjZmTU8tZ1JhWC1NQmNGNy1zRTZJd2RZckU3QTNWcnctMURFcHc0dm10RlVkSnpNY0gycHZkanpyMkgzVHBEYWFjb0J4LTJvV0hKdGw3UjNHMjNlWUkzVUtn?oc=5",
-   "source": "ELLE",
-   "published": "2026-12-01T02:52:33+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-12-02T02:37:32+00:00",
-   "notified": true
-  },
-  {
-   "id": "573537673aab6c95",
-   "title": "機票買1送1今開搶！可飛曼谷、東京、釜山 星宇全航線折扣 - 壹蘋新聞網",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05R1pCUk1mNV9CM3B3VkpCZTh5aGVzSXpYS01PNWUyVXUzdzNzWVhHYjVwMlp3ZmJZNnpBWGc2Sks4VGdJbWFHeUlFQ3k0N3JYSWR4V2l5RXNrZnNqdTNUdXVrNG5GWGxjV0I1WlU2T2xWZmRRZWtVTVFTbGNtZw?oc=5",
-   "source": "壹蘋新聞網",
-   "published": "2026-12-01T01:36:00+00:00",
-   "routes": [
-    "NRT/HND",
-    "BKK/DMK"
-   ],
-   "first_seen": "2026-12-01T02:10:18+00:00",
-   "notified": true
-  },
-  {
-   "id": "1f607fb7ab2bda83",
-   "title": "東京、雪梨機票買一送一！雄獅旅遊×星宇航空明天開搶，熊本、香港來回2,888元起 | ELLE - Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQZ2s3ZTRiaFE0LW1VTXRPQlBFYXZGdmhHMEc1SXVweDYyTWVUZGFkOGdrVUZMVFloeXBMck1mQ01QRFlvQUR5ZXBzTk5LOFBRY0F2b3E2RmRKTThHU3RMMktfZWZZV3lsTnFBRy1HMVVMQWZKeDlpWENXcGJFTkFYZFZQb3FhNnRxVG1KN1RWVWd3Z2RRZGVMXzJNcVZSTlZIU0F3Ukx0SjQ4bDRySU9JQm5YMTBCVnFXclZXYlF2MFZGaUZSVnJocTlGdV9RS1V5ZXc4eTFOSEpZM0x0SmtlZk9hLXp3YzFiRkdhM055dnNIeUFldGUtOFFGVF9URzNUcW1hMU1kQkFPZW1GanBaUTZTZzM2VkFSNjg1N2paU1VjYUZNSm9iY3p2dy1fb0VPLWh0X3RVQ1FTR1BBMU1Ia3M2NVFKRzhN?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-11-30T19:31:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-12-01T02:10:18+00:00",
-   "notified": true
-  },
-  {
-   "id": "852396cccab4ebc7",
-   "title": "出國旅遊成常態 雄獅携星宇航空推優惠，熊本來回2,888元、雪梨、東京機票買一送一！ - 蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EQktWLWp3ZTRvcWZrLVlmZV9IaWEyS3Job2c1empfMGtNY19jY0R3MDdTbHNlXzVjOVhwU09NZDB0RjNrTi13Skc5TTR2eUtITlE?oc=5",
-   "source": "蕃新聞",
-   "published": "2026-11-30T09:20:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-12-01T02:10:18+00:00",
-   "notified": true
-  },
-  {
-   "id": "f5cc357992f73b19",
-   "title": "雄獅12月1日開搶！星宇航空雪梨、東京機票買一送一 - UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ORFpuSXZNbUw5QzByZF9sdmQyUEpHeXpOVkNYMG1QWTRzWjd3Y19QVVE5MWZ6WmNxODZIZXJSMDRnZV9xTS13Y1JUeWpJZ0h60gFWQVVfeXFMTW5MOXdQdjNVQXdUcEMwQXBVbkNxSURZX2x3cnp1MkZTZGdBZkRQelZUM1U5MXFNNUpHSW1rX1BZT1pwVDNyaVFMWVBMYnFRTncxU2I4SXc?oc=5",
-   "source": "UDN",
-   "published": "2026-11-30T06:34:28+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-12-03T07:27:23+00:00",
-   "notified": true
-  },
-  {
-   "id": "92398062a565af87",
-   "title": "港航周二激賞飛｜香港航空平機票凌晨開搶！首爾來回$651起、福岡$1,062起 包23kg寄艙行李 - U Travel",
-   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQbWs5X2FpVGI4U3ZGaTVKNDJyUllYX0Q4aVYtbkJYbWFhRUVabHllSDdoVEtadHRzZ2o0RXlTLVBoRi1BSFFfd3I5ZnhfM3MwZ0tFb3ZVbFFRamc5SnRGNE5wT3JLVldpVnpFMllBRXNmRFJwY0VKbS0tbEdNa3VTT2g4RTQ1MHJpUmhIT1prSWo1QmhEMDdMQnZOUzg1ckd4NjN1amR5TzNqNEc3eTJLa0NjT2F6aTkyODFET2g5aWNPZWZRWmZLS3ByU2NjLWxIVWtNcDczenV1M3FwNTZ2OUV4dkhFd1BGZ1JUOGstWEI0TFUxd1JsNGYzYzVpUFFaa1JoVkdlbXZiZW5rOXJEbXo2d2NGWi1QRTI2NTJkblB0NGpDSmNVRlRHcmMtTEpmTXJXU2ZWS2FzWEkyQkY1T1haNU5mR2FFUVU2bVF6TndxQ2NsWEhHUVdyemZyb1RURGUxTXQ4VEotSXhCelBnMk9WeXBvR1Y5Q1NVa1oycFg1RHpFeUpyMVVrN2pRWEh5S1F0VExXcDI4bEdjTnBXdHhROHhXS1ZBR2dUeXpTR2NmQktCUmE0dHZjcmJjc3JsQzE1c2dzMkQwZ1gtZkZZVjJJOEVSaGM?oc=5",
-   "source": "U Travel",
-   "published": "2026-11-30T06:09:45+00:00",
-   "routes": [
-    "ICN/GMP"
-   ],
-   "first_seen": "2026-11-30T08:27:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "759a9bcd91b24e65",
-   "title": "12/1開搶！星宇雪梨、東京機票買一送一，2027寒假春節旅行一次搞定 - Harper's BAZAAR",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXVHMkctYm9oa0o2TUV6LURXbElVeHBsbDUyRmFCY2gzVEhVNndHZ3hlLWdzZ09ucG9HMHFZVjZKUURCZmRSeVpQb3N6LWJ4ZkZvMHJJdnJlQ1lzRWF1NGRJMURCXzY5ZDJ2YnZpaFE5ekpWVXgyWl9pR210dWZpcDV1QWktcUpBbE9UM21ETlh5Yi11c2dvakV1Zk9FeTIxWG5ST1hHYWVwcWt3ZHYzR1NpbUpSUGlK?oc=5",
-   "source": "Harper's BAZAAR",
-   "published": "2026-11-30T06:04:33+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-30T08:27:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "0d87ecf1b0b8a067",
-   "title": "機票買一送一開搶！星宇東京、雪梨５航點限時優惠，熊本來回2888元 - 食尚玩家",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWQjNXeUJWVXdKd0pleUM2SW1WTUN1MzJGTG1Lb3FzY1FtQzhNNkl2NmhPSU45bGdDVU9McDNyZFhOWWhJNTZDaDZ1NnVZTlFHNU1RR2Q2VQ?oc=5",
-   "source": "食尚玩家",
-   "published": "2026-11-30T03:59:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-30T08:27:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "ecc214be8bf41758",
-   "title": "12/1開搶！星宇雪梨、東京機票買一送一 - 鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYUUN6LWlsSjFtSE5nNk8xemFjaFZuRmdhdGFJekZWVWMwOTEtWnZCeUpPUjVJZ0NpT3NnSmNXMUhOOFVyWDVWdkdka0RtakcyNzl1LWFuVXFzUkFXYVE?oc=5",
-   "source": "鏡週刊Mirror Media",
-   "published": "2026-11-30T03:37:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-30T08:27:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "b20f45491a3891b7",
-   "title": "雄獅12/1開搶！星宇航空雪梨、東京機票買一送一 - 三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhbkVQcnBCOGZLeVVHS3VFUlhHeTRkUUwxWUsxWVlINkw5Qk05MDljaHgxYVJBTGlxbEY1LU8wU05ONEczY3RzX9IBTEFVX3lxTE1sM2RmbThlWmstbUJLYzdldTZXTTN4bUpCWlV1bkpQMG4yd1p3VUdmaGhkTVNOUHI0akhveEE0cnBGNHM3LW5BNHo1cTk?oc=5",
-   "source": "三立新聞",
-   "published": "2026-11-30T03:37:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-12-04T20:53:22+00:00",
-   "notified": true
-  },
-  {
-   "id": "15bcd9ad8ebbac86",
-   "title": "雄獅、星宇聯手放大絕！東京、雪梨機票買一送一 熊本來回2,888元 - UDN",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uY19tdFIyMDdybUk5bEtMNGlKcnBNeDVyZ1RGbENYakFocXNKMk9BMkxTYUNZemFMaXVyelZQbTlQRm5PZHRvQXUtTHVpX29lSXFZWnB30gFWQVVfeXFMT25jX210UjIwN3JtSTlsS0w0aUpycE14NXJnVEZsQ1hqQWhxc0oyT0EyTFNhQ1l6YUxpdXJ6VlBtOVBGbk9kdG9BdS1MdWlfb2VJcVlacHc?oc=5",
-   "source": "UDN",
-   "published": "2026-11-30T02:57:06+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-30T08:27:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "c30a86ff17cb85e1",
-   "title": "星宇雪梨、東京機票買1送1明開搶　指定航點一口價2888元 - ETtoday旅遊雲",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCSkxRVXZCTWJkLVgzMXppRzZ5VnVCMW9xYnRkX3BoZlh2MTlIektJQTJibDAzWmlDU1NZYThPeC04d1VfaHBmOUU4dkl1eE1PdmI5VG1XTk1jUdIBT0FVX3lxTE9JdXpwa3NWVDdRdWR0cWd2eFZDVWZaVnBFUHJYWUNlZDNBQ2RlazRIamVQcGswX3gyVmI1RHhVOW1LaU13SEs2dUhUWFRVaFU?oc=5",
-   "source": "ETtoday旅遊雲",
-   "published": "2026-11-30T02:41:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-30T08:27:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "cff9e90554bf68df",
-   "title": "雄獅12／1開搶！雪梨、東京機票買一送一、熊本來回2,888元再享日本周遊券買一送一- 生活 - 工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wTTVMbFpLbTZIcHY4SnFtN0VKdUJyOXlDOXRzVlRXbW5qazIyTlFEb0NVMmY5V2c5OVRqczJPUHhqa2FXTkk5X0hGMFBLZEg5bjJmckpvQWN1ZWxsdUdj?oc=5",
-   "source": "工商時報",
-   "published": "2026-11-30T01:57:00+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-30T08:27:16+00:00",
-   "notified": true
-  },
-  {
-   "id": "508c16a1a2bcd8ad",
-   "title": "雄獅旅遊12月1日開搶星宇機票 雪梨、東京買一送一、熊本2,888元 - LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcXUzdUlmUV9XcDRrcDRFcHZWTDFFRXdPQkJGeHBXdkZGUkFodEVpalc3TFp4d21xTWN3cnJteTNFdnhBR0FGbHBwUVFQZ1pDYVJTMkFQX016dGx3ckZNWE1uYlNwT3R1ZTc5STlKV0YzNVdYa2g4a3dEaHJRb3k1M2hsVmIzQXRGVW5tZkZpUGNpX0QwaTJDRjVVcWJXQjdYV2RLR00zV3EtN0s1TV9qZzdUUmc4SXNEQV9oOFhuYVRpOUxXd0gyVTBBbVdseFNOZnA5OXNDcEtlaE1RNEdINEF1amJiTi12NmttRkkyaENPN3AtNmFfNjQ5UTItYkltNjRyT0d2TE5BZkxhSzNlYkYwZnZpQ2JFT3JlNFNhODFCZEgzb3czMmlrYlNaQmxzOURpdUpqU192ZjlpUW16bDFpVUpJYngtVGE5NVI5REdQQUg1bFhONmln?oc=5",
-   "source": "LIFE 生活網",
-   "published": "2026-11-30T01:38:31+00:00",
-   "routes": [
-    "NRT/HND"
-   ],
-   "first_seen": "2026-11-30T08:27:16+00:00",
    "notified": true
   }
  ]
