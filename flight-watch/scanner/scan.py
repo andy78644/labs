@@ -193,7 +193,7 @@ def run(args):
     alerts_cfg = cfg.get("alerts", {})
 
     out_routes, all_deals, errors = [], [], []
-    stats = {"failed": 0}
+    stats = {"failed": 0, "queries": 0}
     give_up = cfg.get("give_up_after_failures", 2)
     for route in routes:
         key, r_origin = route["key"], route["origin"]
@@ -207,6 +207,7 @@ def run(args):
                 print("\n".join(["Errors:"] + errors), file=sys.stderr)
                 raise NoFaresError(f"Gave up after {stats['failed']} queries failed and none returned fares: "
                                    "the provider is probably blocked or broken.")
+            stats["queries"] += 1
             fare = search_fare(provider, route["origins"], route["dests"], dep, ret, search.get("max_stops"),
                                delay, errors, filter_opts(search), stats)
             if fare:
@@ -290,9 +291,15 @@ def run(args):
 
     if args.dry_run:
         return latest
-    if routes and not any(r["fares"] for r in out_routes):
+    if routes and not any(r["fares"] for r in out_routes) and stats["failed"]:
+        # Queries errored and none got fares: the provider is blocked or broken.
         # Keep the last good data on disk rather than an empty dashboard.
         raise NoFaresError("No fares at all: the provider is probably blocked or broken.")
+    # Otherwise Google answered every query, and "no matching flights" (or no
+    # future dates left to check) is a real result: save it like any other scan.
+    if routes and not stats["queries"]:
+        print("::warning::Every watched date is in the past, so nothing was checked. "
+              "Add new dates in settings.html or data/watchlist.json.")
     save_json(data_dir / "latest.json", latest)
     save_json(data_dir / "history.json", history)
     delivered = False
@@ -358,7 +365,8 @@ def price_updates(out_routes, ncfg, state, now):
     if ncfg.get("daily_summary", True) and local.hour >= ncfg.get("summary_hour", 8) \
             and daily.get("date") != local.date().isoformat():
         last = daily.get("best", {})
-        summary = [{**r, "last_summary": last.get(r["key"])} for r in out_routes]
+        # Routes whose dates have all passed have nothing to report.
+        summary = [{**r, "last_summary": last.get(r["key"])} for r in out_routes if r.get("fare_keys", True)]
         state["summary"] = {"date": local.date().isoformat(),
                             "best": {r["key"]: r["best"]["price"] for r in out_routes if r["best"]}}
         changes = []  # the summary already lists every route

@@ -272,8 +272,11 @@ class FlakyGoogle(unittest.TestCase):
                              dry_run=False, no_notify=True, skip_promos=True)
             scan_mod.run(args)
             first = json.loads((d / "latest.json").read_text())["routes"][0]
-            with mock.patch.object(scan_mod, "search_fare", return_value=None):
-                with self.assertRaises(scan_mod.NoFaresError):   # nothing real at all: keep files
+            def blocked(p, o, ds, dep, ret, ms, delay, errors, opts=None, stats=None):
+                stats["failed"] += 1
+                return None
+            with mock.patch.object(scan_mod, "search_fare", side_effect=blocked):
+                with self.assertRaises(scan_mod.NoFaresError):   # blocked, nothing real at all: keep files
                     scan_mod.run(args)
             (d / "config.yml").write_text("origin: TPE\nroutes: [{to: NRT, dates: ['2099-01-01'], stay_nights: [2]},"
                                           " {to: KIX, dates: ['2099-01-01'], stay_nights: [2]}]\n"
@@ -349,6 +352,41 @@ class BlockedScans(unittest.TestCase):
         self.assertEqual(cm.exception.code, 1)
         latest = json.loads((self.d / "latest.json").read_text())
         self.assertTrue(all(r["fares"] for r in latest["routes"]))   # last good data kept
+
+    def test_no_matching_flights_is_a_result_not_a_failure(self):
+        import io, json
+        from contextlib import redirect_stderr, redirect_stdout
+        from unittest import mock
+        from scanner import scan as scan_mod
+        with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            scan_mod.main(self.argv)                      # a good scan first
+            with mock.patch.object(scan_mod, "search_fare", return_value=None):   # Google answered, nothing matched
+                for _ in range(4):
+                    scan_mod.main(self.argv)              # never exits 1
+        self.assertFalse((self.d / scan_mod.HEALTH_FILE).exists())
+        routes = json.loads((self.d / "latest.json").read_text())["routes"]
+        self.assertEqual([r["fares"] for r in routes], [[], [], []])   # the empty result is saved
+        self.assertTrue(all(r["last_seen"] for r in routes))            # dashboard still shows the last price
+
+    def test_all_dates_in_the_past_is_not_a_failure(self):
+        import io
+        from contextlib import redirect_stderr, redirect_stdout
+        from scanner import scan as scan_mod
+        (self.d / "config.yml").write_text(
+            "origin: TPE\nroutes: [{to: NRT, dates: ['2001-01-01'], stay_nights: [2]}]\n"
+            "notify: {daily_summary: false}\n", encoding="utf-8")
+        with redirect_stdout(io.StringIO()) as out, redirect_stderr(io.StringIO()):
+            for _ in range(4):
+                scan_mod.main(self.argv)
+        self.assertIn("Every watched date is in the past", out.getvalue())
+        self.assertFalse((self.d / scan_mod.HEALTH_FILE).exists())
+
+    def test_daily_summary_skips_routes_with_no_dates_left(self):
+        from scanner.scan import price_updates
+        routes = [{"key": "A", "best": None, "fares": [], "fare_keys": [], "prev_best": None},
+                  {"key": "B", "best": None, "fares": [], "fare_keys": ["2099-01-01"], "prev_best": None}]
+        _, summary = price_updates(routes, {"summary_hour": 0}, {}, NOW)
+        self.assertEqual([r["key"] for r in summary], ["B"])
 
 
 class FlightFilters(unittest.TestCase):
